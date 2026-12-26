@@ -9,14 +9,14 @@ const badges = { screen: '1080P', mic: 'MIC', face: 'CAM', scissors: 'PNG', clou
 const homeFaqs = faqs.slice(0, 6)
 
 usePageHead({
-  title: '猛贰录屏 - Windows 电脑录屏软件｜自媒体/知识付费录屏 · 网页录屏对比 · 录屏软件下载',
-  description: '在找网页录屏、在线录屏工具、PC 网页录屏、浏览器录屏或免费网页录屏？猛贰录屏是 Windows 电脑录屏软件（需安装 EXE）：高清录屏、系统声音+麦克风、圆形 Facecam、20GB 云盘与云剪辑；另附网页录屏对比、自媒体录屏、知识付费课程、小红书/抖音/B站/公众号录制教程。',
+  title: '猛贰录屏（猛二录屏）- Windows 电脑录屏软件｜自媒体/知识付费录屏 · 录屏软件下载',
+  description: '在找网页录屏、在线录屏工具、PC 网页录屏、浏览器录屏或免费网页录屏？猛贰录屏（也常被搜作「猛二录屏」）是 Windows 电脑录屏软件（需安装 EXE）：高清录屏、系统声音+麦克风、圆形 Facecam、20GB 云盘与云剪辑；另附网页录屏对比、自媒体录屏、知识付费课程、小红书/抖音/B站/公众号录制教程。',
   path: '/',
-  keywords: '猛贰录屏,Windows录屏软件,Windows电脑录屏软件,电脑录屏,Windows怎么录屏,电脑怎么录屏,电脑录屏怎么录声音,录屏带摄像头,高清录屏,屏幕录制,云盘录屏,云端剪辑,录屏软件下载,麦克风录制,摄像头录屏,Facecam,截图标注,自媒体录屏,知识付费录屏,知识付费课程录制,小红书录屏,抖音录屏,B站录屏,公众号录屏,网页录屏,在线录屏工具,网页录屏,在线录屏工具,PC网页录屏,浏览器录屏,免费网页录屏,不用下载软件录屏,浏览器直接录制屏幕,网页版录屏保存视频,在线屏幕录制工具免费,网页录屏怎么录声音,网页录屏支持系统音频,电脑网页录屏工具,无安装录屏工具,免费在线录屏，不用装软件,浏览器一键录屏教程,网页录屏工具分享,PC免安装录屏神器,在线录屏，保存高清视频,网页端录屏，适合演示教程',
+  keywords: '猛贰录屏,猛二录屏,猛二录屏软件,猛二录屏下载,猛二录屏官网,Windows录屏软件,Windows电脑录屏软件,电脑录屏,Windows怎么录屏,电脑怎么录屏,电脑录屏怎么录声音,录屏带摄像头,高清录屏,屏幕录制,云盘录屏,云端剪辑,录屏软件下载,麦克风录制,摄像头录屏,Facecam,截图标注,自媒体录屏,知识付费录屏,知识付费课程录制,小红书录屏,抖音录屏,B站录屏,公众号录屏,网页录屏,在线录屏工具,网页录屏,在线录屏工具,PC网页录屏,浏览器录屏,免费网页录屏,不用下载软件录屏,浏览器直接录制屏幕,网页版录屏保存视频,在线屏幕录制工具免费,网页录屏怎么录声音,网页录屏支持系统音频,电脑网页录屏工具,无安装录屏工具,免费在线录屏，不用装软件,浏览器一键录屏教程,网页录屏工具分享,PC免安装录屏神器,在线录屏，保存高清视频,网页端录屏，适合演示教程',
   schema: [
     {
       '@context': 'https://schema.org', '@type': 'SoftwareApplication',
-      name: '猛贰录屏', applicationCategory: 'MultimediaApplication', operatingSystem: 'Windows 10, Windows 11',
+      name: '猛贰录屏', alternateName: ['猛二录屏', '猛二录屏软件'], applicationCategory: 'MultimediaApplication', operatingSystem: 'Windows 10, Windows 11',
       softwareVersion: '0.8.2', inLanguage: 'zh-CN', url: SITE_URL + '/', downloadUrl: DOWNLOAD_URL,
       screenshot: [absUrl('screenshots/hero-main.webp'), absUrl('screenshots/cloud-editor.webp')],
       description: 'Windows 高清录屏与云剪辑软件，支持系统声音、麦克风、圆形 Facecam 美颜、截图标注和 20GB 云盘。',
@@ -40,7 +40,7 @@ usePageHead({
       <div class="hero-copy">
         <p class="eyebrow">Windows 10 / 11 · 高清屏幕录制</p>
         <h1>Windows 电脑录屏软件<br /><span class="grad">录下来，剪出来。</span></h1>
-        <p class="lead">猛贰录屏是一款 Windows 桌面录屏与云端剪辑工具：全屏或指定区域录制，系统声音 + 麦克风同时收，可选圆形 Facecam 美颜小窗，录完自动上云、一键分享，还能在浏览器里继续剪。</p>
+        <p class="lead">猛贰录屏是一款 Windows 桌面录屏与云端剪辑工具：全屏或指定区域录制，系统声音 + 麦克风同时收，可选圆形 Facecam 美颜小窗，录完自动上云、一键分享，还能在浏览器里继续剪。有些用户会把它搜作「猛二录屏」，也是同一个产品。</p>
         <div class="hero-actions">
           <a class="btn btn-primary btn-lg" :href="DOWNLOAD_URL" download>立即下载 Windows 版 ↓</a>
           <RouterLink class="btn btn-outline btn-lg" to="/features">查看全部功能 →</RouterLink>
