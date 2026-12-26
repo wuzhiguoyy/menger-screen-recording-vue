@@ -8,6 +8,8 @@ import ScreenRecordWithSound from './pages/ScreenRecordWithSound.vue'
 import ScreenRecordWithCamera from './pages/ScreenRecordWithCamera.vue'
 import RecordEditAndShare from './pages/RecordEditAndShare.vue'
 import HowToChooseScreenRecorder from './pages/HowToChooseScreenRecorder.vue'
+import WebRecorderCompare from './pages/WebRecorderCompare.vue'
+import SelfMediaGuide from './pages/SelfMediaGuide.vue'
 import FaqView from './pages/FaqView.vue'
 import PrivacyView from './pages/PrivacyView.vue'
 import TermsView from './pages/TermsView.vue'
@@ -23,6 +25,8 @@ export const routes = [
   { path: '/guides/screen-record-with-camera-facecam', name: 'guide-facecam', component: ScreenRecordWithCamera },
   { path: '/guides/record-edit-and-share', name: 'guide-edit-share', component: RecordEditAndShare },
   { path: '/guides/how-to-choose-screen-recorder', name: 'guide-choose', component: HowToChooseScreenRecorder },
+  { path: '/guides/web-screen-recorder-without-install', name: 'guide-web-vs-desktop', component: WebRecorderCompare },
+  { path: '/guides/self-media-screen-recording', name: 'guide-self-media', component: SelfMediaGuide },
   { path: '/faq', name: 'faq', component: FaqView },
   { path: '/privacy', name: 'privacy', component: PrivacyView },
   { path: '/terms', name: 'terms', component: TermsView },
