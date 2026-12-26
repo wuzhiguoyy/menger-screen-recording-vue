@@ -1,33 +1,44 @@
-// Tiny Worker for verification files and www canonicalization.
-// Workers Static Assets would 307 .html URLs to extensionless paths; search-engine
-// ownership files must be served as-is at their exact .html URL (HTTP 200).
+// Cloudflare Worker for mengpc.com: verification files, www redirect, and own-domain downloads.
 const verificationFiles = {
   '/ByteDanceVerify.html': 'dVti30d8g4O1z8aYD/KI',
   '/baidu_verify_codeva-IEzug1LQdO.html': '59bf944ee7486645776c98a08b4e6ad0',
   '/baidu_verify_codeva-6AfG4aWQ4A.html': '7e4181684353d45934650d23db0620d3',
 };
-
+const RELEASE_BASE = 'https://github.com/wuzhiguoyy/menger-screen-recording-vue/releases/download/v0.8.2/';
+const DOWNLOAD_FILES = new Set([
+  'MengErRecorder-Setup-0.8.2.exe',
+  'MengErRecorder-Setup-0.8.2.exe.sha256',
+]);
 export default {
   async fetch(request, env) {
     const url = new URL(request.url);
-
     if (Object.prototype.hasOwnProperty.call(verificationFiles, url.pathname)) {
-      return new Response(verificationFiles[url.pathname], {
-        status: 200,
-        headers: {
-          'content-type': 'text/html; charset=utf-8',
-          'cache-control': 'no-store',
-        },
-      });
+      return new Response(verificationFiles[url.pathname], { status: 200, headers: { 'content-type': 'text/html; charset=utf-8', 'cache-control': 'no-store' } });
     }
-
-    // Safety net in case the zone-level Redirect Rule does not run first.
     if (url.hostname === 'www.mengpc.com') {
-      url.protocol = 'https:';
-      url.hostname = 'mengpc.com';
+      url.protocol = 'https:'; url.hostname = 'mengpc.com';
       return Response.redirect(url.toString(), 301);
     }
-
+    if (url.pathname.startsWith('/downloads/')) {
+      const name = url.pathname.slice('/downloads/'.length);
+      if (DOWNLOAD_FILES.has(name)) {
+        if (request.method !== 'GET' && request.method !== 'HEAD') return new Response('Method Not Allowed', { status: 405, headers: { Allow: 'GET, HEAD' } });
+        const headers = new Headers();
+        const range = request.headers.get('Range');
+        if (range) headers.set('Range', range);
+        let upstream;
+        try {
+          upstream = await fetch(RELEASE_BASE + name, { method: request.method, headers, redirect: 'follow' });
+        } catch (e) {
+          return new Response('Download temporarily unavailable. Please retry from https://mengpc.com/download', { status: 502 });
+        }
+        if (!upstream.ok && upstream.status !== 206) return upstream;
+        const out = new Headers(upstream.headers);
+        out.delete('set-cookie');
+        if (request.method === 'GET') out.set('content-disposition', 'attachment; filename="' + name + '"');
+        return new Response(upstream.body, { status: upstream.status, headers: out });
+      }
+    }
     return env.ASSETS.fetch(request);
   },
 };

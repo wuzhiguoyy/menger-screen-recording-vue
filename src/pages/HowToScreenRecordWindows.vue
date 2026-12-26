@@ -12,7 +12,7 @@ usePageHead({
   schema: [
     { '@context': 'https://schema.org', '@type': 'HowTo', name: 'Windows 电脑怎么录屏？使用猛贰录屏录制全屏或指定区域', totalTime: 'PT3M',
       step: [
-        { '@type': 'HowToStep', name: '下载安装', text: '打开 mengpc.com/download 下载 Windows 安装包 EXE，双击按向导安装。' },
+        { '@type': 'HowToStep', name: '下载安装', text: '打开 mengpc.com/download 下载 Windows 安装包 EXE，双击后在 UAC 点“是”，再按向导安装。' },
         { '@type': 'HowToStep', name: '选择录制范围', text: '打开猛贰录屏，选择全屏或区域；需要讲解时打开麦克风旁白，需要录电脑内播放的声音时打开系统声音。' },
         { '@type': 'HowToStep', name: '开始录制', text: '选择帧率后点开始录制，3 秒倒计时后开始；F10 暂停/继续，F9 停止。' },
         { '@type': 'HowToStep', name: '上传与分享', text: '停止后填写标题上传，完成后到我的录制回放、复制分享链接或进入云端剪辑。' },
@@ -41,7 +41,7 @@ usePageHead({
       <h2>方法二：用猛贰录屏录全屏 / 指定区域</h2>
       <p>如果视频是给客户、学生或同事看的，通常需要更完整的画面与后期。下面是 Windows 电脑怎么录屏的通用步骤（以猛贰录屏为例）：</p>
       <ol>
-        <li><strong>下载安装：</strong>打开 <RouterLink to="/download">猛贰录屏下载页</RouterLink> 下载 Windows 安装包 EXE，双击，按安装向导点“下一步”。安装完成后桌面/开始菜单会出现「猛贰录屏」。</li>
+        <li><strong>下载安装：</strong>打开 <RouterLink to="/download">猛贰录屏下载页</RouterLink> 下载 Windows 安装包 EXE，双击，在 UAC 点“是”，按安装向导点“下一步”。安装完成后桌面/开始菜单会出现「猛贰录屏」。</li>
         <li><strong>选择录制范围：</strong>打开主窗口，选「全屏」录整个显示器；或选「区域」只录课件、软件界面、网页等一块范围。</li>
         <li><strong>打开要录的声音：</strong>录电脑里的视频、会议或游戏声音，打开「系统声音」；要录自己的讲解，打开「麦克风旁白」。两者可以同时开，旁边有实时电平。</li>
         <li><strong>需要人像就开 Facecam：</strong>点击 Facecam 开关，可选圆形小窗，并进行位置、缩放、镜像、磨皮/提亮设置。</li>

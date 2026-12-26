@@ -4,11 +4,11 @@ export const asset = (path) => BASE.replace(/\/$/, '/') + String(path).replace(/
 export const canonical = (path = '/') => new URL(String(path).replace(/^\//, ''), SITE_URL + '/').toString()
 export const absUrl = (path = '/') => SITE_URL + '/' + String(path).replace(/^\//, '')
 
-export const DOWNLOAD_FILE = 'downloads/MengErRecorder-Setup-0.8.1.exe'
-export const DOWNLOAD_URL = 'https://nebu.nat100.top/menger-site/' + DOWNLOAD_FILE
-export const DOWNLOAD_NAME = 'MengErRecorder-Setup-0.8.1.exe'
+export const DOWNLOAD_FILE = 'downloads/MengErRecorder-Setup-0.8.2.exe'
+export const DOWNLOAD_URL = SITE_URL + '/' + DOWNLOAD_FILE
+export const DOWNLOAD_NAME = 'MengErRecorder-Setup-0.8.2.exe'
 export const DOWNLOAD_SIZE = '约 152 MB'
-export const DOWNLOAD_SHA256 = '5BF531FAF83AB18E6C82C983E39C3A39F4575122BFCC65AAF803BEAAC8FB0B31'
+export const DOWNLOAD_SHA256 = 'C3A9D22241A2238287CC73CE1582FA4C06BC6C9BA690FB0B386FEA02042BCB16'
 
 export const NAV = [
   { to: '/', label: '首页' },

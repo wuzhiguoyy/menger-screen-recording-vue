@@ -45,7 +45,7 @@ usePageHead({
 
       <h2>电脑无水印录屏怎么做？</h2>
       <ol>
-        <li>打开 <RouterLink to="/download">猛贰录屏 Windows 下载页</RouterLink> 下载 EXE，双击按向导安装。</li>
+        <li>打开 <RouterLink to="/download">猛贰录屏 Windows 下载页</RouterLink> 下载 EXE，双击后在 UAC 点“是”，再按向导安装。</li>
         <li>注册并登录账号（登录后录制无水印、不限时长）。</li>
         <li>选择全屏或指定区域，按需打开系统声音、麦克风旁白、Facecam。</li>
         <li>点击开始录制 → 3 秒倒计时开始；F9 停止并保存。</li>

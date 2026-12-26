@@ -17,7 +17,7 @@ usePageHead({
     {
       '@context': 'https://schema.org', '@type': 'SoftwareApplication',
       name: '猛贰录屏', applicationCategory: 'MultimediaApplication', operatingSystem: 'Windows 10, Windows 11',
-      softwareVersion: '0.8.1', inLanguage: 'zh-CN', url: SITE_URL + '/', downloadUrl: DOWNLOAD_URL,
+      softwareVersion: '0.8.2', inLanguage: 'zh-CN', url: SITE_URL + '/', downloadUrl: DOWNLOAD_URL,
       screenshot: [absUrl('screenshots/hero-main.webp'), absUrl('screenshots/cloud-editor.webp')],
       description: 'Windows 高清录屏与云剪辑软件，支持系统声音、麦克风、圆形 Facecam 美颜、截图标注和 20GB 云盘。',
       featureList: ['全屏与指定区域录制', '麦克风 + 系统声音', '圆形 Facecam 美颜小窗', '截图与箭头/矩形/文字/马赛克标注', '20GB 云盘与断点续传', '在线云端剪辑'],
@@ -45,7 +45,7 @@ usePageHead({
           <a class="btn btn-primary btn-lg" :href="DOWNLOAD_URL" download>立即下载 Windows 版 ↓</a>
           <RouterLink class="btn btn-outline btn-lg" to="/features">查看全部功能 →</RouterLink>
         </div>
-        <p class="hero-note">下载得到官方 EXE 安装包（{{ DOWNLOAD_SIZE }}）· Windows 10 / 11 64 位 · 双击按向导安装</p>
+        <p class="hero-note">下载得到官方 EXE 安装包（{{ DOWNLOAD_SIZE }}）· Windows 10 / 11 64 位 · 双击后在 UAC 点“是”，再按向导安装</p>
         <div class="hero-meta"><span>OBS Studio 33 内核</span><span>最高 4K 原生自适应</span><span>录后无水印</span></div>
       </div>
       <div class="hero-visual">

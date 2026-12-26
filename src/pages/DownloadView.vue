@@ -8,7 +8,7 @@ const shaUrl = DOWNLOAD_URL + '.sha256'
 const requirements = [
   ['操作系统', 'Windows 10 / Windows 11（64 位）'],
   ['处理器', '支持 64 位 Windows 的现代 x86-64 CPU'],
-  ['安装方式', '双击 EXE，按向导安装；按当前用户安装，不需要管理员权限'],
+  ['安装方式', '双击 EXE → UAC 点“是” → 按向导安装'],
   ['磁盘空间', '安装约 540 MB（包含内置 OBS Studio 33 运行时与资源）'],
   ['网络', '登录、上传、分享、云剪辑需要联网；录制可本地进行'],
   ['摄像头', '可选。没有摄像头也能正常录屏'],
@@ -16,7 +16,7 @@ const requirements = [
 
 usePageHead({
   title: '下载猛贰录屏 Windows 版 - EXE 安装包｜Windows 10/11 高清录屏',
-  description: '下载猛贰录屏 Windows EXE 安装包。约 152 MB，包含 OBS Studio 33 运行时。双击安装向导即可完成安装，自动创建桌面与开始菜单快捷方式。支持 Windows 10/11 64 位。',
+  description: '下载猛贰录屏 Windows EXE 安装包。约 152 MB，包含 OBS Studio 33 运行时。双击后在用户账户控制点“是”，按向导即可完成安装，自动创建桌面与开始菜单快捷方式。支持 Windows 10/11 64 位。',
   path: '/download',
   keywords: '猛贰录屏下载,录屏软件下载,Windows录屏软件,录屏软件安装包,EXE安装包,电脑录屏下载,高清录屏软件,Windows10录屏,Windows11录屏',
   schema: [
@@ -35,18 +35,18 @@ usePageHead({
       <div>
         <span class="eyebrow">DOWNLOAD FOR WINDOWS</span>
         <h1>下载猛贰录屏<br />Windows 安装包</h1>
-        <p class="lead">一个 EXE，双击打开安装向导，按提示点“下一步”就能装好。安装完成后自动创建桌面和开始菜单快捷方式。</p>
-        <div class="hero-meta" style="margin-top:24px"><span>Windows 10 / 11 64 位</span><span>按用户安装 · 无需管理员</span><span>包含 OBS Studio 33 运行时</span></div>
-        <p class="hero-note" style="color:#9cbac6">版本 v0.8.1 preview · {{ DOWNLOAD_SIZE }} · 下载文件：{{ DOWNLOAD_NAME }}</p>
+        <p class="lead">一个 EXE，双击后 Windows 会请求管理员权限，点“是”再按向导点“下一步”就能装好。安装完成后自动创建桌面和开始菜单快捷方式。</p>
+        <div class="hero-meta" style="margin-top:24px"><span>Windows 10 / 11 64 位</span><span>双击后 UAC 点“是”</span><span>包含 OBS Studio 33 运行时</span></div>
+        <p class="hero-note" style="color:#9cbac6">版本 v0.8.2 preview · {{ DOWNLOAD_SIZE }} · 下载文件：{{ DOWNLOAD_NAME }}</p>
       </div>
       <aside class="download-card">
         <p class="file">官方 Windows 安装包 · EXE</p>
         <h2>{{ DOWNLOAD_NAME }}</h2>
-        <div class="download-meta"><span>版本 v0.8.1</span><span>{{ DOWNLOAD_SIZE }}</span><span>Windows x64</span></div>
+        <div class="download-meta"><span>版本 v0.8.2</span><span>{{ DOWNLOAD_SIZE }}</span><span>Windows x64</span></div>
         <a class="btn btn-primary btn-xl" :href="DOWNLOAD_URL" download>↓ 点击下载 Windows 安装包</a>
         <ol class="download-steps">
           <li>下载完成后，在浏览器的“下载”中找到这个 EXE</li>
-          <li>双击运行，按安装向导点击“下一步”</li>
+          <li>双击运行 → Windows 询问“是否允许此应用更改设备”时点“是” → 按安装向导点击“下一步”</li>
           <li>安装完成后从桌面快捷方式打开猛贰录屏</li>
         </ol>
         <div class="checksum"><strong>SHA256：</strong>{{ DOWNLOAD_SHA256 }}<br /><a :href="shaUrl" download>下载 .sha256 校验文件</a></div>
@@ -66,12 +66,12 @@ usePageHead({
       <div class="panel" style="padding:32px">
         <span class="kicker">BEFORE YOU INSTALL</span>
         <h2 style="font-size:30px;margin:0 0 16px;color:var(--ink)">安装前请确认</h2>
-        <div class="note" style="margin-top:0"><strong>关于 Windows 提示：</strong>当前安装包尚未提交代码签名，首次运行 Windows SmartScreen 可能显示“未知发布者”。请先核对本页的 SHA256；确认一致后选择“更多信息 → 仍要运行”。</div>
+        <div class="note" style="margin-top:0"><strong>关于 Windows 提示：</strong>当前安装包尚未提交代码签名，首次运行 Windows SmartScreen 可能显示“未知发布者”。请先核对本页的 SHA256；确认一致后选择“更多信息 → 仍要运行”。随后用户账户控制（UAC）会询问管理员权限，点“是”继续。</div>
         <ul class="check-list">
           <li>系统为 Windows 10 或 Windows 11 64 位</li>
-          <li>下载的文件名是 <code>MengErRecorder-Setup-0.8.1.exe</code></li>
+          <li>下载的文件名是 <code>MengErRecorder-Setup-0.8.2.exe</code></li>
           <li>建议在下载页复制 SHA256，用 PowerShell <code>Get-FileHash 文件 -Algorithm SHA256</code> 核对</li>
-          <li>安装目录默认为当前用户的 Programs 目录，不需要管理员权限</li>
+          <li>安装时需要管理员权限（仅用于释放安装文件）；安装目录为当前用户的 Programs 目录</li>
           <li>登录后才能使用 20GB 云盘、云剪辑和分享；游客可试录 2 分钟</li>
         </ul>
         <p style="margin-top:18px;color:var(--muted);font-size:14px">卸载：在 Windows 设置 → 应用 → 已安装的应用中找到“猛贰录屏”，或者运行安装目录里的 unins000.exe。</p>
@@ -85,7 +85,7 @@ usePageHead({
       <p>安装完成后，桌面上的“猛贰录屏”快捷方式会启动主窗口。主界面默认选择当前主显示器，想录一部分屏幕就点“区域”再框选范围。先试一次：打开“系统声音”和“麦克风旁白”，确认右边电平表有跳动；选择 60 FPS，点击“开始录制”。三秒倒计时后开始，F10 暂停，F9 停止并保存。</p>
       <p>停止后，填写标题并上传。上传完成后可以在“我的录制”中预览、复制私密链接、下载 MP4，或者点击“剪辑”进入云端剪辑。</p>
       <h3>视频教程在哪里？</h3>
-      <p>页面还在持续补充中。当前可先查看 <RouterLink to="/features">功能详解</RouterLink> 和 <RouterLink to="/faq">常见问题</RouterLink>；如果安装或使用中遇到问题，也可以在 <a href="https://gitee.com/wuzhiguo/menger-screen-recording" target="_blank" rel="noopener">Gitee 仓库</a> 查看更新记录。</p>
+      <p>页面还在持续补充中。当前可先查看 <RouterLink to="/features">功能详解</RouterLink> 和 <RouterLink to="/faq">常见问题</RouterLink>；如果安装或使用中遇到问题，可以查看常见问题或重新下载最新安装包。</p>
       <h3>为什么安装包这么大？</h3>
       <p>安装包内置了完整的 OBS Studio 33 运行时与画面/音视频组件（约 540 MB 安装体积），所以不需要客户另外下载安装 OBS。压缩后的 EXE 安装包约 152 MB。</p>
       <h3>后续版本如何更新？</h3>
