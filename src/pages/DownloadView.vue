@@ -37,12 +37,12 @@ usePageHead({
         <h1>下载猛贰录屏<br />Windows 安装包</h1>
         <p class="lead">一个 EXE，双击后 Windows 会请求管理员权限，点“是”再按向导点“下一步”就能装好。安装完成后自动创建桌面和开始菜单快捷方式。</p>
         <div class="hero-meta" style="margin-top:24px"><span>Windows 10 / 11 64 位</span><span>双击后 UAC 点“是”</span><span>包含 OBS Studio 33 运行时</span></div>
-        <p class="hero-note" style="color:#9cbac6">版本 v0.8.3 preview · {{ DOWNLOAD_SIZE }} · 下载文件：{{ DOWNLOAD_NAME }}</p>
+        <p class="hero-note" style="color:#9cbac6">版本 v0.8.4 preview · {{ DOWNLOAD_SIZE }} · 下载文件：{{ DOWNLOAD_NAME }}</p>
       </div>
       <aside class="download-card">
         <p class="file">官方 Windows 安装包 · EXE</p>
         <h2>{{ DOWNLOAD_NAME }}</h2>
-        <div class="download-meta"><span>版本 v0.8.3</span><span>{{ DOWNLOAD_SIZE }}</span><span>Windows x64</span></div>
+        <div class="download-meta"><span>版本 v0.8.4</span><span>{{ DOWNLOAD_SIZE }}</span><span>Windows x64</span></div>
         <a class="btn btn-primary btn-xl" :href="DOWNLOAD_URL" download>↓ 点击下载 Windows 安装包</a>
         <ol class="download-steps">
           <li>下载完成后，在浏览器的“下载”中找到这个 EXE</li>
