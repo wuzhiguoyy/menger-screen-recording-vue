@@ -69,7 +69,7 @@ usePageHead({
         <div class="note" style="margin-top:0"><strong>关于 Windows 提示：</strong>当前安装包尚未提交代码签名，首次运行 Windows SmartScreen 可能显示“未知发布者”。请先核对本页的 SHA256；确认一致后选择“更多信息 → 仍要运行”。随后用户账户控制（UAC）会询问管理员权限，点“是”继续。</div>
         <ul class="check-list">
           <li>系统为 Windows 10 或 Windows 11 64 位</li>
-          <li>下载的文件名是 <code>MengErRecorder-Setup-0.8.2.exe</code></li>
+          <li>下载的文件名是 <code>MengErRecorder-Setup.exe</code></li>
           <li>建议在下载页复制 SHA256，用 PowerShell <code>Get-FileHash 文件 -Algorithm SHA256</code> 核对</li>
           <li>安装时需要管理员权限（仅用于释放安装文件）；安装目录为当前用户的 Programs 目录</li>
           <li>登录后才能使用 20GB 云盘、云剪辑和分享；游客可试录 2 分钟</li>
