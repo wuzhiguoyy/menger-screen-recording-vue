@@ -5,7 +5,7 @@ import { featureCards, faqs, steps, guides } from '../content'
 import { SITE_URL, DOWNLOAD_URL, DOWNLOAD_SIZE, asset, absUrl } from '../site'
 import CtaBand from '../components/CtaBand.vue'
 
-const badges = { screen: '1080P', mic: 'MIC', face: 'CAM', scissors: 'PNG', cloud: '20GB', edit: 'CUT' }
+const featureIcons = { screen: 'feature-icons/screen.webp', mic: 'feature-icons/mic.webp', face: 'feature-icons/face.webp', scissors: 'feature-icons/scissors.webp', cloud: 'feature-icons/cloud.webp', edit: 'feature-icons/edit.webp' }
 const homeFaqs = faqs.slice(0, 6)
 
 usePageHead({
@@ -77,7 +77,7 @@ usePageHead({
       </div>
       <div class="feature-grid">
         <article v-for="f in featureCards" :key="f.title" class="feature-card">
-          <div class="icon-chip">{{ badges[f.icon] || 'REC' }}</div>
+          <img class="feature-icon" :src="asset(featureIcons[f.icon] || 'feature-icons/screen.webp')" :alt="f.title + ' 图标'" width="68" height="68" loading="lazy" />
           <h3>{{ f.title }}</h3>
           <p>{{ f.text }}</p>
         </article>

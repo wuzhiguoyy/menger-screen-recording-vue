@@ -5,7 +5,7 @@ import { featureCards } from '../content'
 import { SITE_URL, asset, absUrl } from '../site'
 import CtaBand from '../components/CtaBand.vue'
 
-const badges = { screen: '1080P', mic: 'MIC', face: 'CAM', scissors: 'PNG', cloud: '20GB', edit: 'CUT' }
+const featureIcons = { screen: 'feature-icons/screen.webp', mic: 'feature-icons/mic.webp', face: 'feature-icons/face.webp', scissors: 'feature-icons/scissors.webp', cloud: 'feature-icons/cloud.webp', edit: 'feature-icons/edit.webp' }
 usePageHead({
   title: '猛贰录屏功能详解：Windows 电脑录屏软件｜录声音、带摄像头、截图标注与云盘',
   description: '全面了解猛贰录屏：基于 OBS Studio 33 内核的全屏/区域录制、麦克风与系统声音、圆形 Facecam 美颜、3 秒倒计时、F9/F10/F8 热键、截图标注、20GB 云盘分片上传和我的录制列表。',
@@ -35,7 +35,7 @@ usePageHead({
     <div class="container">
       <div class="feature-grid">
         <article v-for="f in featureCards" :key="f.title" class="feature-card">
-          <div class="icon-chip">{{ badges[f.icon] || 'REC' }}</div>
+          <img class="feature-icon" :src="asset(featureIcons[f.icon] || 'feature-icons/screen.webp')" :alt="f.title + ' 图标'" width="68" height="68" loading="lazy" />
           <h3>{{ f.title }}</h3><p>{{ f.text }}</p>
         </article>
       </div>
