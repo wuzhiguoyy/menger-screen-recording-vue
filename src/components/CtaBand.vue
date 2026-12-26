@@ -16,7 +16,7 @@ defineProps({
       </div>
       <div class="cta-actions">
         <a class="btn btn-primary btn-lg" :href="DOWNLOAD_URL" download>立即下载 Windows 版</a>
-        <RouterLink class="btn btn-ghost" to="/faq">先看安装说明</RouterLink>
+        <RouterLink class="btn btn-ghost btn-lg" to="/faq">先看安装说明</RouterLink>
       </div>
     </div>
   </section>
