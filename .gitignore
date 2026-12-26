@@ -1,0 +1,17 @@
+node_modules/
+dist/
+pnpm-debug.log*
+.DS_Store
+# 安装包体积大，不进 Gitee；本地构建/部署时放入此目录
+public/downloads/*.exe
+public/downloads/*.sha256
+.env
+
+# installer build artifacts (hundreds of MB)
+installer/payload/
+installer/output/
+.vite-ssg-temp/
+.vite/
+
+github/
+
