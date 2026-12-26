@@ -4,6 +4,7 @@
 const verificationFiles = {
   '/ByteDanceVerify.html': 'dVti30d8g4O1z8aYD/KI',
   '/baidu_verify_codeva-IEzug1LQdO.html': '59bf944ee7486645776c98a08b4e6ad0',
+  '/baidu_verify_codeva-6AfG4aWQ4A.html': '7e4181684353d45934650d23db0620d3',
 };
 
 export default {
