@@ -8,7 +8,7 @@ usePageHead({
   title: '自媒体录屏怎么做？知识付费课程、小红书/抖音/B站/公众号录制教程',
   description: '做自媒体、知识付费课程、小红书/抖音/B站/公众号内容，如何把屏幕、系统声音、麦克风讲解和圆形摄像头录清楚？教程讲录课步骤、竖屏 9:16 导出、字幕和分享，并介绍 Windows 录屏软件猛贰录屏。',
   path: '/guides/self-media-screen-recording',
-  keywords: '自媒体录屏,知识付费录屏,知识付费课程录制,小红书录屏,抖音录屏,B站录屏,公众号录屏,自媒体视频录制,课程录屏软件,网课录屏,游戏录屏,录制教程,短视频录屏',
+  keywords: '自媒体录屏,知识付费录屏,知识付费课程录制,小红书录屏,抖音录屏,B站录屏,公众号录屏,自媒体视频录制,课程录屏软件,网课录屏,游戏录屏,录制教程,短视频录屏,自媒体录屏软件推荐,B站教程录屏,抖音短视频录屏,录屏带摄像头人脸,课程录制软件,电脑无水印录屏工具',
   schema: [
     { '@context': 'https://schema.org', '@type': 'Article', headline: '自媒体录屏怎么做？知识付费课程与小红书/抖音/B站/公众号录制教程', url: SITE_URL + '/guides/self-media-screen-recording', inLanguage: 'zh-CN', datePublished: '2026-12-26', dateModified: '2026-12-26', author: { '@type': 'Organization', name: '猛贰录屏' } },
     { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [{ '@type': 'ListItem', position: 1, name: '首页', item: SITE_URL + '/' }, { '@type': 'ListItem', position: 2, name: '录屏教程', item: SITE_URL + '/guides' }, { '@type': 'ListItem', position: 3, name: '自媒体与知识付费录屏', item: SITE_URL + '/guides/self-media-screen-recording' }] },
@@ -63,6 +63,26 @@ usePageHead({
       <h2>录屏有水印吗？</h2>
       <p>注册并登录后录制的视频无水印、不限时长；未登录游客可试录，单次最长 2 分钟且只保留本次会话临时缓存，不能云盘上传和分享。每个账号自动分配 20GB 云盘，上传前按剩余空间校验；云剪辑导出副本也计入配额。</p>
 
+      <h2>自媒体录屏软件推荐：博主怎么挑？</h2>
+      <p>搜“自媒体录屏软件推荐”，不要只看到下载量就选。对照下面几点：</p>
+      <ul>
+        <li>能不能录全屏/区域，录出来的画面是否够清楚，适合发小红书/抖音/B站。</li>
+        <li>系统声音和麦克风能不能分别开关、分别调音量；口播没有声音，视频就白录。</li>
+        <li>有没有圆形 Facecam 人像、大小位置与磨皮，录制中能否开关。</li>
+        <li>录完能不能上传云盘、剪辑、加字幕、导出竖屏 9:16；导出是否为 MP4。</li>
+        <li>是否登录后无水印，视频时长与云盘容量是否够用。</li>
+      </ul>
+      <p><RouterLink to="/guides/how-to-choose-screen-recorder">完整录屏软件选购指南 →</RouterLink></p>
+
+      <h2>B站教程录屏 / 抖音短视频录屏怎么做？</h2>
+      <p><strong>B站教程录屏：</strong>一般选 16:9 横屏、1080p，演示类 30/60 FPS 即可。录完用云剪辑裁掉等待、加字幕，导出 MP4 后上传 B站。如果是游戏录屏，可以参考<RouterLink to="/guides/game-screen-recording">游戏录屏高帧率教程</RouterLink>。</p>
+      <p><strong>抖音短视频录屏：</strong>通常选 9:16 竖屏，配大字幕更易看懂。先录横屏再从云剪辑改 9:16 会裁切左右，所以录制时把重点内容放中间，或直接用“区域”框出竖屏范围。剪辑时选 9:16、30/60 FPS 导出，再上传抖音；猛贰录屏不提供一键发布接口。</p>
+
+      <h2>录屏带摄像头人脸怎么设置？</h2>
+      <p>在猛贰录屏主界面打开「Facecam 小窗」，点「小窗设置」：拖动到合适的角落，选择 20/30/40% 大小，可开启镜像；磨皮和提亮各 0–100，建议轻量保持自然。录制中也可以开关 Facecam。详细步骤看<RouterLink to="/guides/screen-record-with-camera-facecam">录屏怎么带摄像头教程</RouterLink>。</p>
+
+      <h2>课程录制软件 / 知识付费录屏怎么选？</h2>
+      <p>知识付费课程除了麦克风口播，还经常要录 PPT、软件演示和老师人像。课程录制软件重点看：录屏清晰度、麦克风和系统声音、圆形 Facecam、录完能否裁剪加字幕以及分享链接。更细的选购点见<RouterLink to="/guides/course-recording">课程录制软件怎么选</RouterLink>。如果关心水印与免费时长，看<RouterLink to="/guides/watermark-free-screen-recording">电脑无水印录屏工具</RouterLink>。</p>
       <h2>自媒体录屏常见问题</h2>
       <h3>自媒体录屏用手机还是电脑？</h3>
       <p>需要录软件操作、课程课件、网页或游戏画面时，用 Windows 电脑录屏更方便：区域更大、键鼠操作顺手，还能剪成 9:16 发小红书或抖音。</p>

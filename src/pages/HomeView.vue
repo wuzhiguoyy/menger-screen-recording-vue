@@ -9,8 +9,8 @@ const badges = { screen: '1080P', mic: 'MIC', face: 'CAM', scissors: 'PNG', clou
 const homeFaqs = faqs.slice(0, 6)
 
 usePageHead({
-  title: '猛贰录屏 - Windows 电脑录屏软件｜网页录屏/在线录屏工具对比 · 高清录屏+声音+摄像头+云剪辑',
-  description: '在找网页录屏、在线录屏工具、PC 网页录屏、浏览器录屏或免费网页录屏？猛贰录屏是 Windows 电脑录屏软件（需安装 EXE）：全屏/区域高清录制、系统声音+麦克风旁白、圆形 Facecam 美颜、截图标注、20GB 云盘与在线云端剪辑。下载安装包，双击安装即可使用；另附网页录屏与桌面录屏对比。',
+  title: '猛贰录屏 - Windows 电脑录屏软件｜自媒体/知识付费录屏 · 网页录屏对比 · 录屏软件下载',
+  description: '在找网页录屏、在线录屏工具、PC 网页录屏、浏览器录屏或免费网页录屏？猛贰录屏是 Windows 电脑录屏软件（需安装 EXE）：高清录屏、系统声音+麦克风、圆形 Facecam、20GB 云盘与云剪辑；另附网页录屏对比、自媒体录屏、知识付费课程、小红书/抖音/B站/公众号录制教程。',
   path: '/',
   keywords: '猛贰录屏,Windows录屏软件,Windows电脑录屏软件,电脑录屏,Windows怎么录屏,电脑怎么录屏,电脑录屏怎么录声音,录屏带摄像头,高清录屏,屏幕录制,云盘录屏,云端剪辑,录屏软件下载,麦克风录制,摄像头录屏,Facecam,截图标注,自媒体录屏,知识付费录屏,知识付费课程录制,小红书录屏,抖音录屏,B站录屏,公众号录屏,网页录屏,在线录屏工具,网页录屏,在线录屏工具,PC网页录屏,浏览器录屏,免费网页录屏,不用下载软件录屏,浏览器直接录制屏幕,网页版录屏保存视频,在线屏幕录制工具免费,网页录屏怎么录声音,网页录屏支持系统音频,电脑网页录屏工具,无安装录屏工具,免费在线录屏，不用装软件,浏览器一键录屏教程,网页录屏工具分享,PC免安装录屏神器,在线录屏，保存高清视频,网页端录屏，适合演示教程',
   schema: [
@@ -177,7 +177,7 @@ usePageHead({
       <div class="section-head center">
         <span class="kicker">RECORDING TUTORIALS</span>
         <h2>Windows 录屏教程：第一次录也能学会</h2>
-        <p>系统自带录屏怎么开、录屏没声音怎么办、怎么带摄像头、录完怎么剪辑？这些客户常搜的问题，我们已经写成一步一步的教程。</p>
+        <p>系统自带录屏怎么开、录屏没声音怎么办、怎么带摄像头、录完怎么剪辑？还包含自媒体录屏、知识付费课程、小红书/抖音/B站、游戏/会议录屏和网页录屏对比。</p>
       </div>
       <div class="feature-grid">
         <RouterLink v-for="g in guides.slice(0, 3)" :key="g.to" :to="g.to" class="feature-card">
@@ -187,6 +187,7 @@ usePageHead({
         </RouterLink>
       </div>
       <p style="text-align:center;margin-top:26px"><RouterLink class="btn btn-ghost" to="/guides">查看全部录屏教程 →</RouterLink></p>
+      <p style="text-align:center;margin-top:14px;font-size:14px">热门场景：<RouterLink to="/guides/self-media-screen-recording">自媒体录屏</RouterLink> · <RouterLink to="/guides/game-screen-recording">游戏录屏</RouterLink> · <RouterLink to="/guides/course-recording">课程录制软件</RouterLink> · <RouterLink to="/guides/meeting-recording">会议录屏</RouterLink> · <RouterLink to="/guides/watermark-free-screen-recording">无水印录屏</RouterLink></p>
     </div>
   </section>
   <section class="section white" id="faq">

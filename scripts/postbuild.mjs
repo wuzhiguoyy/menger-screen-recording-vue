@@ -18,6 +18,10 @@ const pageList = [
   ['guides/screen-record-with-camera-facecam', '0.8', 'monthly'], ['guides/record-edit-and-share', '0.8', 'monthly'],
   ['guides/how-to-choose-screen-recorder', '0.8', 'monthly'], ['guides/web-screen-recorder-without-install', '0.8', 'monthly'],
   ['guides/self-media-screen-recording', '0.8', 'monthly'], ['cloud-editing', '0.9', 'weekly'],
+  ['guides/game-screen-recording', '0.8', 'monthly'],
+  ['guides/course-recording', '0.8', 'monthly'],
+  ['guides/meeting-recording', '0.8', 'monthly'],
+  ['guides/watermark-free-screen-recording', '0.8', 'monthly'],
   ['download', '0.9', 'weekly'], ['faq', '0.8', 'monthly'], ['privacy', '0.3', 'yearly'], ['terms', '0.3', 'yearly'],
 ]
 const lastmod = new Date().toISOString().slice(0, 10)

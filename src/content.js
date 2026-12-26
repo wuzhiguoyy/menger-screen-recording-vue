@@ -36,4 +36,8 @@ export const guides = [
   { to: '/guides/how-to-choose-screen-recorder', tag: 'GUIDE', title: '录屏软件怎么选？', desc: '选 Windows 录屏软件的 6 个实用标准：画质帧率、声音、摄像头、截图、云盘、剪辑与隐私。' },
   { to: '/guides/web-screen-recorder-without-install', tag: 'WEB', title: '网页录屏不用装软件？', desc: '对比网页录屏/在线录屏工具与 Windows 桌面录屏：不用下载的优缺点、系统声音/摄像头限制与选择建议。' },
   { to: '/guides/self-media-screen-recording', tag: 'CREATOR', title: '自媒体录屏 / 知识付费课程怎么录？', desc: '小红书、抖音、B站、公众号、知识付费课程的自媒体录屏教程：录声音、带 Facecam、剪 9:16 竖屏与分享。' },
+  { to: '/guides/game-screen-recording', tag: 'GAME', title: '游戏录屏怎么录？', desc: 'Windows 游戏录屏软件推荐与高帧率设置：60/120FPS、系统声音+麦克风、无水印录制和剪辑。' },
+  { to: '/guides/course-recording', tag: 'COURSE', title: '课程录制软件怎么选？', desc: '网课、知识付费课程录屏教程：老师录课、麦克风口播、Facecam、课程剪辑与分享。' },
+  { to: '/guides/meeting-recording', tag: 'MEETING', title: '会议录屏怎么录？', desc: 'Windows 会议录屏教程：录腾讯会议、钉钉、飞书等会议画面与系统声音、麦克风，注意录前授权。' },
+  { to: '/guides/watermark-free-screen-recording', tag: 'NO WATERMARK', title: '电脑无水印录屏工具怎么选？', desc: '免费无水印录屏怎么选：Windows 自带 Game Bar、免费限制、登录后无水印政策与导出检查。' },
 ]
