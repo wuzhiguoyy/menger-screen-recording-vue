@@ -37,12 +37,12 @@ usePageHead({
         <h1>下载猛贰录屏<br />Windows 安装包</h1>
         <p class="lead">一个 EXE，双击打开安装向导，按提示点“下一步”就能装好。安装完成后自动创建桌面和开始菜单快捷方式。</p>
         <div class="hero-meta" style="margin-top:24px"><span>Windows 10 / 11 64 位</span><span>按用户安装 · 无需管理员</span><span>包含 OBS Studio 33 运行时</span></div>
-        <p class="hero-note" style="color:#9cbac6">版本 v0.8 preview · {{ DOWNLOAD_SIZE }} · 下载文件：{{ DOWNLOAD_NAME }}</p>
+        <p class="hero-note" style="color:#9cbac6">版本 v0.8.1 preview · {{ DOWNLOAD_SIZE }} · 下载文件：{{ DOWNLOAD_NAME }}</p>
       </div>
       <aside class="download-card">
         <p class="file">官方 Windows 安装包 · EXE</p>
         <h2>{{ DOWNLOAD_NAME }}</h2>
-        <div class="download-meta"><span>版本 v0.8</span><span>{{ DOWNLOAD_SIZE }}</span><span>Windows x64</span></div>
+        <div class="download-meta"><span>版本 v0.8.1</span><span>{{ DOWNLOAD_SIZE }}</span><span>Windows x64</span></div>
         <a class="btn btn-primary btn-xl" :href="DOWNLOAD_URL" download>↓ 点击下载 Windows 安装包</a>
         <ol class="download-steps">
           <li>下载完成后，在浏览器的“下载”中找到这个 EXE</li>
@@ -69,7 +69,7 @@ usePageHead({
         <div class="note" style="margin-top:0"><strong>关于 Windows 提示：</strong>当前安装包尚未提交代码签名，首次运行 Windows SmartScreen 可能显示“未知发布者”。请先核对本页的 SHA256；确认一致后选择“更多信息 → 仍要运行”。</div>
         <ul class="check-list">
           <li>系统为 Windows 10 或 Windows 11 64 位</li>
-          <li>下载的文件名是 <code>MengErRecorder-Setup-0.8.0.exe</code></li>
+          <li>下载的文件名是 <code>MengErRecorder-Setup-0.8.1.exe</code></li>
           <li>建议在下载页复制 SHA256，用 PowerShell <code>Get-FileHash 文件 -Algorithm SHA256</code> 核对</li>
           <li>安装目录默认为当前用户的 Programs 目录，不需要管理员权限</li>
           <li>登录后才能使用 20GB 云盘、云剪辑和分享；游客可试录 2 分钟</li>

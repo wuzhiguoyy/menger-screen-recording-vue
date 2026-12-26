@@ -80,10 +80,10 @@ VITE_SITE_URL=https://你的域名
 - `installer/setup.iss` — Inno Setup 脚本（per-user 安装到 `%LOCALAPPDATA%\Programs\MengErRecorder`，开始菜单/可选桌面快捷方式、卸载器、安装后启动、新商标 SetupIcon）
 - `installer/payload/` — 干净的运行文件：新版 `MengErRecorder.exe` + `assets/brand` 新商标 + OBS Studio 33 runtime + GPL 许可/说明（**不含 config/session、logs、recordings**）
 
-用 Inno Setup 的 `ISCC.exe installer\setup.iss` 编译；输出到 `installer/output/MengErRecorder-Setup-0.8.0.exe`。把它复制到：
+用 Inno Setup 的 `ISCC.exe installer\setup.iss` 编译；输出到 `installer/output/MengErRecorder-Setup-0.8.1.exe`。把它复制到：
 
 ```
-public/downloads/MengErRecorder-Setup-0.8.0.exe
+public/downloads/MengErRecorder-Setup-0.8.1.exe
 ```
 
 `public/downloads/*.exe` 和 `*.sha256` 已在 `.gitignore`（约 152MB，不进 Gitee）。`pnpm build` 会把它复制到 `dist/downloads/`。
@@ -111,9 +111,9 @@ docs/                官网实机截图（桌面/移动）
 
 ## 最终安装包记录（2026-12-26）
 
-- 文件：`public/downloads/MengErRecorder-Setup-0.8.0.exe`
+- 文件：`public/downloads/MengErRecorder-Setup-0.8.1.exe`
 - 字节：159,128,105（约 152 MB）
-- SHA256：`AD91DD86E9AB5114C351A71AC7BC640F8E260D8C8773E2A88D54E414C69C5E63`
+- SHA256：`5BF531FAF83AB18E6C82C983E39C3A39F4575122BFCC65AAF803BEAAC8FB0B31`
 - 实测：Inno Setup 6.7.4 编译；静默安装 exit0；安装版从 `_install_test2` 启动，OBS engine ready / cameraAvailable=True / 热键注册；卸载 exit0。安装日志无 session/config。
 - 公网预览：https://nebu.nat100.top/menger-site/download
 
@@ -127,7 +127,7 @@ docs/                官网实机截图（桌面/移动）
 - Custom domains：添加 `mengpc.com`（主）与 `www.mengpc.com`。Cloudflare Pages 的 `_redirects` 不支持域名级重定向，请在 Cloudflare Redirect Rules 里给 www 配置 301 到 apex，并只把 apex 设为主 canonical。当前 mengpc.com 只有 SOA，尚未配置解析；Cloudflare 绑定 custom domain 后按其提示设置 CNAME/NS 即可。
 - `_headers` 已配置 HTML 不缓存、assets 长缓存、nosniff、Referrer-Policy、Permissions-Policy。
 - 注意：Cloudflare Pages `_redirects` 只支持路径级重定向，域名级 301 必须在 Cloudflare Redirect Rules 设置。
-- 安装包 159MB 不进 GitHub，所以下载按钮指向已上线验证的持久 URL：`https://nebu.nat100.top/menger-site/downloads/MengErRecorder-Setup-0.8.0.exe`（一键下载，SHA 不变）。
+- 安装包 159MB 不进 GitHub，所以下载按钮指向已上线验证的持久 URL：`https://nebu.nat100.top/menger-site/downloads/MengErRecorder-Setup-0.8.1.exe`（一键下载，SHA 不变）。
 - Bing 验证码暂时没有：拿到后在 Cloudflare Pages 环境变量设 `BING_SITE_VERIFICATION`，重新部署即可注入 meta；或在 Cloudflare DNS 加 TXT 验证。
 
 ### 如果 Cloudflare 显示的是 Workers Git 构建（部署命令 `npx wrangler deploy`）
