@@ -1,3 +1,9 @@
+const REMOVED_PRIVATE_SCREENSHOTS = new Set([
+  '/screenshots/screenshot-annotated.webp',
+  '/screenshots/facecam.webp',
+  '/screenshots/playback.webp',
+  '/screenshots/settings.webp',
+]);
 // Cloudflare Worker for mengpc.com: verification files, www redirect, and own-domain downloads.
 const verificationFiles = {
   '/ByteDanceVerify.html': 'dVti30d8g4O1z8aYD/KI',
@@ -12,6 +18,7 @@ const DOWNLOAD_FILES = new Set([
 export default {
   async fetch(request, env) {
     const url = new URL(request.url);
+    if (REMOVED_PRIVATE_SCREENSHOTS.has(url.pathname)) return new Response('Not Found', { status: 404, headers: { 'cache-control': 'no-store' } });
     if (Object.prototype.hasOwnProperty.call(verificationFiles, url.pathname)) {
       return new Response(verificationFiles[url.pathname], { status: 200, headers: { 'content-type': 'text/html; charset=utf-8', 'cache-control': 'no-store' } });
     }

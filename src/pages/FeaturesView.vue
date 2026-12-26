@@ -62,11 +62,11 @@ usePageHead({
 
       <h2>圆形 Facecam 美颜小窗</h2>
       <p>可选打开摄像头，把摄像头画面裁成圆形人脸小窗。它支持拖动位置、20/30/40% 缩放、镜像；美颜包含磨皮和提亮，强度 0–100。点击“小窗设置”可以调整；录制中也能开关 Facecam。设备缺少摄像头时会在启动时提示“可关闭 Facecam 继续录屏”，不会阻挡录制。</p>
-      <div class="shot" style="max-width:780px;margin:22px 0"><img :src="asset('screenshots/facecam.webp')" width="960" height="540" loading="lazy" alt="圆形 Facecam 美颜小窗实际录制画面" /></div>
+      <div class="shot" style="max-width:780px;margin:22px 0"><img :src="asset('screenshots/facecam-demo.webp')" width="960" height="540" loading="lazy" alt="圆形 Facecam 美颜小窗示意：示例头像，不含真人画面" /></div>
 
       <h2>截图与标注：录制中也能截</h2>
       <p>在录制中或录完后都能截图。截图标注支持箭头、矩形、文字和马赛克，并支持撤销、清空、复制和保存 PNG。录制过程中按 F8 即可调出截图标注窗口。做教程时，一个圈、一个箭头，往往比一百句解释更直接。</p>
-      <div class="shot" style="max-width:900px;margin:22px 0"><img :src="asset('screenshots/screenshot-annotated.webp')" width="1920" height="1080" loading="lazy" alt="猛贰录屏截图标注编辑器" /></div>
+      <div class="shot" style="max-width:900px;margin:22px 0"><img :src="asset('screenshots/screenshot-annotated-demo.webp')" width="1920" height="1080" loading="lazy" alt="猛贰录屏截图标注示意：示例文档的箭头、矩形和文字标注" /></div>
 
       <h2>20GB 云盘：分片上传，断点续传</h2>
       <p>每个账号自动分配 20GB 云盘。停止录制后，客户端创建上传会话，按 8MB 分片、3 并发上传到自有 MinIO 存储；上报 ETag 后完成分片合并并校验，再更新用量。网络不好时可以暂停/继续或失败重试，重启客户端后待上传任务可继续。</p>

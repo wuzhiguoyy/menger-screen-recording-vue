@@ -114,24 +114,24 @@ usePageHead({
     <div class="container">
       <div class="section-head">
         <span class="kicker">REAL SCREENSHOTS</span>
-        <h2>看看它在 Windows 上真实的样子</h2>
-        <p>下面是软件的真实界面截图，不是拼贴的概念图。</p>
+        <h2>看看它在 Windows 上的界面样子</h2>
+        <p>下面是脱敏后的界面示意，已替换真实桌面、账号、文件路径和人脸，不含个人隐私。</p>
       </div>
       <div class="shot-grid">
         <figure class="shot-card">
-          <div class="shot"><img :src="asset('screenshots/screenshot-annotated.webp')" width="1920" height="1080" loading="lazy" alt="猛贰录屏截图标注：箭头、矩形、文字、马赛克、撤销和保存 PNG" /></div>
+          <div class="shot"><img :src="asset('screenshots/screenshot-annotated-demo.webp')" width="1920" height="1080" loading="lazy" alt="猛贰录屏截图标注示意：示例文档上显示箭头、矩形和文字标注（演示界面）" /></div>
           <h3>截图与标注</h3><p>录制中按 F8，或用截图入口；箭头、矩形、文字、马赛克，直接保存 PNG。</p>
         </figure>
         <figure class="shot-card">
-          <div class="shot"><img :src="asset('screenshots/facecam.webp')" width="960" height="540" loading="lazy" alt="猛贰录屏 Facecam：圆形摄像头小窗，可拖动缩放镜像与美颜" /></div>
+          <div class="shot"><img :src="asset('screenshots/facecam-demo.webp')" width="960" height="540" loading="lazy" alt="猛贰录屏 Facecam 示意：圆形摄像头小窗，可拖动缩放镜像与美颜（示例头像）" /></div>
           <h3>圆形 Facecam 小窗</h3><p>可选打开摄像头：拖动位置、20/30/40% 缩放、镜像、磨皮与提亮 0–100。</p>
         </figure>
         <figure class="shot-card">
-          <div class="shot"><img :src="asset('screenshots/playback.webp')" width="1046" height="835" loading="lazy" alt="猛贰录屏内置播放器：云端录制回放、下载、分享与剪辑" /></div>
+          <div class="shot"><img :src="asset('screenshots/playback-demo.webp')" width="1046" height="835" loading="lazy" alt="猛贰录屏内置播放器示意：示例录制回放、下载、分享与剪辑" /></div>
           <h3>内置播放与分享</h3><p>上传完成后在线回放，复制私密分享链接、下载 MP4、重命名、删除或进入剪辑。</p>
         </figure>
         <figure class="shot-card">
-          <div class="shot"><img :src="asset('screenshots/settings.webp')" width="806" height="635" loading="lazy" alt="猛贰录屏设置页：默认帧率、配置目录与账号状态" /></div>
+          <div class="shot"><img :src="asset('screenshots/settings-demo.webp')" width="806" height="635" loading="lazy" alt="猛贰录屏设置页示意：默认帧率与快捷键（不含真实账号和路径）" /></div>
           <h3>简洁的设置与账号</h3><p>默认帧率、Facecam 设置、账号登录与云盘配额一目了然。</p>
         </figure>
       </div>

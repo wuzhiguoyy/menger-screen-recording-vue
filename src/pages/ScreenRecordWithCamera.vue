@@ -44,7 +44,7 @@ usePageHead({
         <li><strong>美颜：</strong>磨皮和提亮各支持 0–100 强度。先轻一点使用，保持自然、不糊脸。</li>
         <li><strong>开始录制：</strong>调整好后点录制。录制中 Facecam 也能开关；F10 暂停/继续，F9 停止。</li>
       </ol>
-      <div class="shot" style="max-width:780px;margin:26px 0"><img :src="asset('screenshots/facecam.webp')" width="960" height="540" loading="lazy" alt="猛贰录屏的圆形 Facecam 美颜摄像头小窗" /></div>
+      <div class="shot" style="max-width:780px;margin:26px 0"><img :src="asset('screenshots/facecam-demo.webp')" width="960" height="540" loading="lazy" alt="猛贰录屏的圆形 Facecam 美颜摄像头小窗" /></div>
 
       <h2>找到摄像头 / 没有摄像头怎么办？</h2>
       <ul>
