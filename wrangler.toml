@@ -1,6 +1,10 @@
 name = "menger-screen-recording-vue"
+main = "worker.js"
 compatibility_date = "2026-12-26"
 
-# Static-assets-only Worker: serves the vite-ssg dist folder (no main script needed).
+# Assets are served via the ASSETS binding from worker.js. run_worker_first lets the
+# tiny Worker serve the Toutiao verification .html URL exactly (200, no 307 redirect).
 [assets]
 directory = "./dist"
+binding = "ASSETS"
+run_worker_first = true
