@@ -1,7 +1,7 @@
 <script setup>
 import { RouterLink } from 'vue-router'
 import { usePageHead } from '../usePageHead'
-import { featureCards, faqs, steps } from '../content'
+import { featureCards, faqs, steps, guides } from '../content'
 import { SITE_URL, DOWNLOAD_URL, DOWNLOAD_SIZE, asset, absUrl } from '../site'
 import CtaBand from '../components/CtaBand.vue'
 
@@ -9,10 +9,10 @@ const badges = { screen: '1080P', mic: 'MIC', face: 'CAM', scissors: 'PNG', clou
 const homeFaqs = faqs.slice(0, 6)
 
 usePageHead({
-  title: '猛贰录屏 - Windows 高清录屏软件｜录屏 + 云盘 + 云剪辑',
-  description: '猛贰录屏是一款基于 OBS Studio 33 内核的 Windows 录屏软件：全屏/区域高清录制、麦克风与系统声音、圆形 Facecam 美颜、截图标注、20GB 云盘与在线云端剪辑。立即下载 Windows 安装包，双击安装即可使用。',
+  title: '猛贰录屏 - Windows 电脑录屏软件｜高清录屏+录声音+摄像头+云剪辑',
+  description: 'Windows 电脑怎么录屏？猛贰录屏是一款基于 OBS Studio 33 内核的 Windows 电脑录屏软件：全屏/区域高清录制、系统声音+麦克风旁白、圆形 Facecam 美颜、截图标注、20GB 云盘与在线云端剪辑。立即下载 Windows 安装包，双击安装即可使用。',
   path: '/',
-  keywords: '猛贰录屏,Windows录屏软件,电脑录屏,高清录屏,屏幕录制,云盘录屏,云端剪辑,录屏软件下载,麦克风录制,摄像头录屏,Facecam,截图标注',
+  keywords: '猛贰录屏,Windows录屏软件,Windows电脑录屏软件,电脑录屏,Windows怎么录屏,电脑怎么录屏,电脑录屏怎么录声音,录屏带摄像头,高清录屏,屏幕录制,云盘录屏,云端剪辑,录屏软件下载,麦克风录制,摄像头录屏,Facecam,截图标注',
   schema: [
     {
       '@context': 'https://schema.org', '@type': 'SoftwareApplication',
@@ -39,7 +39,7 @@ usePageHead({
     <div class="container hero-grid">
       <div class="hero-copy">
         <p class="eyebrow">Windows 10 / 11 · 高清屏幕录制</p>
-        <h1>把屏幕录下来，<br /><span class="grad">把灵感剪出来。</span></h1>
+        <h1>Windows 电脑录屏软件<br /><span class="grad">录下来，剪出来。</span></h1>
         <p class="lead">猛贰录屏是一款 Windows 桌面录屏与云端剪辑工具：全屏或指定区域录制，系统声音 + 麦克风同时收，可选圆形 Facecam 美颜小窗，录完自动上云、一键分享，还能在浏览器里继续剪。</p>
         <div class="hero-actions">
           <a class="btn btn-primary btn-lg" :href="DOWNLOAD_URL" download>立即下载 Windows 版 ↓</a>
@@ -172,6 +172,23 @@ usePageHead({
     </div>
   </section>
 
+  <section class="section" id="guides">
+    <div class="container">
+      <div class="section-head center">
+        <span class="kicker">RECORDING TUTORIALS</span>
+        <h2>Windows 录屏教程：第一次录也能学会</h2>
+        <p>系统自带录屏怎么开、录屏没声音怎么办、怎么带摄像头、录完怎么剪辑？这些客户常搜的问题，我们已经写成一步一步的教程。</p>
+      </div>
+      <div class="feature-grid">
+        <RouterLink v-for="g in guides.slice(0, 3)" :key="g.to" :to="g.to" class="feature-card">
+          <div class="icon-chip">{{ g.tag }}</div>
+          <h3>{{ g.title }}</h3><p>{{ g.desc }}</p>
+          <p style="margin-top:10px;color:var(--accent);font-weight:700">阅读教程 →</p>
+        </RouterLink>
+      </div>
+      <p style="text-align:center;margin-top:26px"><RouterLink class="btn btn-ghost" to="/guides">查看全部录屏教程 →</RouterLink></p>
+    </div>
+  </section>
   <section class="section white" id="faq">
     <div class="container">
       <div class="section-head center"><span class="kicker">FAQ</span><h2>录屏与下载常见问题</h2></div>

@@ -6,8 +6,8 @@ import { SITE_URL } from '../site'
 import CtaBand from '../components/CtaBand.vue'
 
 usePageHead({
-  title: '常见问题 - 猛贰录屏 Windows 录屏软件 FAQ',
-  description: '猛贰录屏常见问题：支持的系统、安装包双击安装、游客 2 分钟限制、登录后无水印、20GB 云盘配额、系统声音与麦克风、Facecam 美颜、截图标注、云剪辑和分享链接。',
+  title: 'Windows 录屏常见问题 - 怎么录屏、录声音、下载安装｜猛贰录屏',
+  description: 'Windows 电脑怎么录屏？电脑录屏怎么录声音？录屏怎么带摄像头？常见问题：Windows 10/11、下载安装包双击安装、游客 2 分钟限制、无水印、20GB 云盘、系统声音与麦克风、Facecam、截图标注、云剪辑与分享链接。',
   path: '/faq',
   keywords: '猛贰录屏常见问题,录屏软件怎么用,录屏安装包,无水印录屏,20GB云盘,录屏游客限制,系统声音录制,Facecam设置,录屏分享链接,SmartScreen未知发布者',
   schema: [
@@ -25,7 +25,7 @@ usePageHead({
     <div class="container">
       <nav class="breadcrumb" aria-label="面包屑导航"><RouterLink to="/">首页</RouterLink> / 常见问题</nav>
       <span class="eyebrow">FAQ</span>
-      <h1>常见问题</h1>
+      <h1>猛贰录屏常见问题：Windows 录屏怎么录、怎么下载安装</h1>
       <p>关于下载、安装、录屏、云盘、隐私和云端剪辑的常见疑问。</p>
     </div>
   </section>

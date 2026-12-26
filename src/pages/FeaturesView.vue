@@ -7,7 +7,7 @@ import CtaBand from '../components/CtaBand.vue'
 
 const badges = { screen: '1080P', mic: 'MIC', face: 'CAM', scissors: 'PNG', cloud: '20GB', edit: 'CUT' }
 usePageHead({
-  title: '猛贰录屏功能详解：Windows 高清录屏、Facecam、截图标注与 20GB 云盘',
+  title: '猛贰录屏功能详解：Windows 电脑录屏软件｜录声音、带摄像头、截图标注与云盘',
   description: '全面了解猛贰录屏：基于 OBS Studio 33 内核的全屏/区域录制、麦克风与系统声音、圆形 Facecam 美颜、3 秒倒计时、F9/F10/F8 热键、截图标注、20GB 云盘分片上传和我的录制列表。',
   path: '/features',
   keywords: 'Windows录屏软件,高清录屏,区域录制,系统声音录制,麦克风录音,Facecam美颜,摄像头录屏,截图标注,云盘上传,猛贰录屏功能',
@@ -26,7 +26,7 @@ usePageHead({
     <div class="container">
       <nav class="breadcrumb" aria-label="面包屑导航"><RouterLink to="/">首页</RouterLink> / 功能详解</nav>
       <span class="eyebrow">FEATURES</span>
-      <h1>猛贰录屏功能详解</h1>
+      <h1>Windows 电脑录屏软件功能详解：高清录屏、录声音、带摄像头</h1>
       <p>一款 Windows 桌面录屏软件应该把“录下来”这件事做简单，再把“怎么用”做顺手。猛贰录屏把高清录制、声音、Facecam、截图标注、云盘上传、分享和云端剪辑串成一条完整工作流。</p>
     </div>
   </section>

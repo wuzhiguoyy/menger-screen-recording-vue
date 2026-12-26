@@ -13,7 +13,10 @@ const env = (k) => process.env[k] || fileEnv(k)
 const siteUrl = (env('VITE_SITE_URL') || 'https://mengpc.com').replace(/\/+$/, '')
 const basePath = new URL(siteUrl).pathname.replace(/\/+$/, '') + '/'
 const pageList = [
-  ['', '1.0', 'daily'], ['features', '0.9', 'weekly'], ['cloud-editing', '0.9', 'weekly'],
+  ['', '1.0', 'daily'], ['features', '0.9', 'weekly'], ['guides', '0.9', 'weekly'],
+  ['guides/how-to-screen-record-windows', '0.8', 'monthly'], ['guides/screen-record-with-sound', '0.8', 'monthly'],
+  ['guides/screen-record-with-camera-facecam', '0.8', 'monthly'], ['guides/record-edit-and-share', '0.8', 'monthly'],
+  ['guides/how-to-choose-screen-recorder', '0.8', 'monthly'], ['cloud-editing', '0.9', 'weekly'],
   ['download', '0.9', 'weekly'], ['faq', '0.8', 'monthly'], ['privacy', '0.3', 'yearly'], ['terms', '0.3', 'yearly'],
 ]
 const lastmod = new Date().toISOString().slice(0, 10)

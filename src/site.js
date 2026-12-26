@@ -14,6 +14,7 @@ export const NAV = [
   { to: '/', label: '首页' },
   { to: '/features', label: '功能' },
   { to: '/cloud-editing', label: '云剪辑' },
+  { to: '/guides', label: '教程' },
   { to: '/download', label: '下载' },
   { to: '/faq', label: '常见问题' },
 ]

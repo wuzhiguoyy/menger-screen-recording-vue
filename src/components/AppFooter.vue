@@ -15,6 +15,7 @@ import { asset } from '../site'
           <h2>产品</h2>
           <RouterLink to="/features">功能详解</RouterLink>
           <RouterLink to="/cloud-editing">云端剪辑</RouterLink>
+          <RouterLink to="/guides">录屏教程</RouterLink>
           <RouterLink to="/download">下载 Windows 版</RouterLink>
         </div>
         <div>

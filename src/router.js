@@ -2,6 +2,12 @@ import HomeView from './pages/HomeView.vue'
 import FeaturesView from './pages/FeaturesView.vue'
 import CloudEditingView from './pages/CloudEditingView.vue'
 import DownloadView from './pages/DownloadView.vue'
+import GuidesView from './pages/GuidesView.vue'
+import HowToScreenRecordWindows from './pages/HowToScreenRecordWindows.vue'
+import ScreenRecordWithSound from './pages/ScreenRecordWithSound.vue'
+import ScreenRecordWithCamera from './pages/ScreenRecordWithCamera.vue'
+import RecordEditAndShare from './pages/RecordEditAndShare.vue'
+import HowToChooseScreenRecorder from './pages/HowToChooseScreenRecorder.vue'
 import FaqView from './pages/FaqView.vue'
 import PrivacyView from './pages/PrivacyView.vue'
 import TermsView from './pages/TermsView.vue'
@@ -11,6 +17,12 @@ export const routes = [
   { path: '/features', name: 'features', component: FeaturesView },
   { path: '/cloud-editing', name: 'cloud-editing', component: CloudEditingView },
   { path: '/download', name: 'download', component: DownloadView },
+  { path: '/guides', name: 'guides', component: GuidesView },
+  { path: '/guides/how-to-screen-record-windows', name: 'guide-record-windows', component: HowToScreenRecordWindows },
+  { path: '/guides/screen-record-with-sound', name: 'guide-sound', component: ScreenRecordWithSound },
+  { path: '/guides/screen-record-with-camera-facecam', name: 'guide-facecam', component: ScreenRecordWithCamera },
+  { path: '/guides/record-edit-and-share', name: 'guide-edit-share', component: RecordEditAndShare },
+  { path: '/guides/how-to-choose-screen-recorder', name: 'guide-choose', component: HowToChooseScreenRecorder },
   { path: '/faq', name: 'faq', component: FaqView },
   { path: '/privacy', name: 'privacy', component: PrivacyView },
   { path: '/terms', name: 'terms', component: TermsView },
