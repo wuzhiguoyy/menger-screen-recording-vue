@@ -129,3 +129,13 @@ docs/                官网实机截图（桌面/移动）
 - 注意：Cloudflare Pages `_redirects` 只支持路径级重定向，域名级 301 必须在 Cloudflare Redirect Rules 设置。
 - 安装包 159MB 不进 GitHub，所以下载按钮指向已上线验证的持久 URL：`https://nebu.nat100.top/menger-site/downloads/MengErRecorder-Setup-0.8.0.exe`（一键下载，SHA 不变）。
 - Bing 验证码暂时没有：拿到后在 Cloudflare Pages 环境变量设 `BING_SITE_VERIFICATION`，重新部署即可注入 meta；或在 Cloudflare DNS 加 TXT 验证。
+
+### 如果 Cloudflare 显示的是 Workers Git 构建（部署命令 `npx wrangler deploy`）
+
+仓库根目录已带 `wrangler.toml`：`name = "menger-screen-recording-vue"`、`[assets] directory = "./dist"`（assets-only，无需 main 脚本）。
+
+- 应用名称：`menger-screen-recording-vue`
+- 构建命令：`pnpm build`
+- 部署命令：保持默认 `npx wrangler deploy`
+- 预览命令：保持默认
+- 保存并部署；部署成功后在 Worker 的 Settings → Domains & Routes 添加自定义域 `mengpc.com`（需先把域名接入同一 Cloudflare 账户）。

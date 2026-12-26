@@ -1,0 +1,6 @@
+﻿name = "menger-screen-recording-vue"
+compatibility_date = "2026-12-26"
+
+# Static-assets-only Worker: serves the vite-ssg dist folder (no main script needed).
+[assets]
+directory = "./dist"
