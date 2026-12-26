@@ -1,25 +1,30 @@
-// Minimal Worker: serve the official ByteDance/Toutiao verification file at its exact
-// .html URL without the Workers Static Assets auto-trailing-slash 307 redirect.
-// All other requests continue to be served by the built vite-ssg assets.
+// Tiny Worker for verification files and www canonicalization.
+// Workers Static Assets would 307 .html URLs to extensionless paths; search-engine
+// ownership files must be served as-is at their exact .html URL (HTTP 200).
+const verificationFiles = {
+  '/ByteDanceVerify.html': 'dVti30d8g4O1z8aYD/KI',
+  '/baidu_verify_codeva-IEzug1LQdO.html': '59bf944ee7486645776c98a08b4e6ad0',
+};
+
 export default {
   async fetch(request, env) {
     const url = new URL(request.url);
 
-    // Safety net in case the zone-level Redirect Rule does not run first.
-    if (url.hostname === 'www.mengpc.com') {
-      url.protocol = 'https:';
-      url.hostname = 'mengpc.com';
-      return Response.redirect(url.toString(), 301);
-    }
-
-    if (url.pathname === '/ByteDanceVerify.html') {
-      return new Response('dVti30d8g4O1z8aYD/KI', {
+    if (Object.prototype.hasOwnProperty.call(verificationFiles, url.pathname)) {
+      return new Response(verificationFiles[url.pathname], {
         status: 200,
         headers: {
           'content-type': 'text/html; charset=utf-8',
           'cache-control': 'no-store',
         },
       });
+    }
+
+    // Safety net in case the zone-level Redirect Rule does not run first.
+    if (url.hostname === 'www.mengpc.com') {
+      url.protocol = 'https:';
+      url.hostname = 'mengpc.com';
+      return Response.redirect(url.toString(), 301);
     }
 
     return env.ASSETS.fetch(request);
