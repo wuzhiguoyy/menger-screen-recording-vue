@@ -19,6 +19,10 @@ export default {
       url.protocol = 'https:'; url.hostname = 'mengpc.com';
       return Response.redirect(url.toString(), 301);
     }
+    if (url.pathname.startsWith('/menger/api/downloads/')) {
+      const target = 'https://nebu.nat100.top' + url.pathname + url.search;
+      return fetch(new Request(target, request));
+    }
     if (url.pathname.startsWith('/downloads/')) {
       const name = url.pathname.slice('/downloads/'.length);
       if (DOWNLOAD_FILES.has(name)) {

@@ -8,7 +8,8 @@ export const DOWNLOAD_FILE = 'MengErRecorder-Setup.exe'
 export const DOWNLOAD_URL = 'https://nebu.nat100.top/menger-site/downloads/MengErRecorder-Setup.exe'
 export const DOWNLOAD_NAME = 'MengErRecorder-Setup.exe'
 export const DOWNLOAD_SIZE = '约 152 MB'
-export const DOWNLOAD_SHA256 = 'c3a9d22241a2238287cc73ce1582fa4c06bc6c9ba690fb0b386fea02042bcb16'
+export const DOWNLOAD_VERSION = '0.8.3'
+export const DOWNLOAD_SHA256 = '4494bf06685624c5ae015393b370fe197ce0b210ed3f1e1d286ba6024704acdd'
 
 export const NAV = [
   { to: '/', label: '首页' },

@@ -3,7 +3,9 @@ import { useHead } from '@unhead/vue'
 import { RouterView } from 'vue-router'
 import AppHeader from './components/AppHeader.vue'
 import AppFooter from './components/AppFooter.vue'
+import { onMounted, onBeforeUnmount } from 'vue'
 import { SITE_URL } from './site'
+import { installDownloadTracking } from './downloadTracking'
 
 useHead({
   htmlAttrs: { lang: 'zh-CN' },
@@ -22,6 +24,8 @@ useHead({
     },
   ],
 })
+onMounted(() => { window.__stopDownloadTracking = installDownloadTracking() })
+onBeforeUnmount(() => { if (window.__stopDownloadTracking) window.__stopDownloadTracking() })
 </script>
 
 <template>

@@ -1,17 +1,17 @@
 ; 猛贰录屏 Windows installer (Inno Setup)
 #define MyAppName "猛贰录屏"
-#define MyAppVersion "0.8.2"
+#define MyAppVersion "0.8.3"
 #define MyAppExe "MengErRecorder.exe"
 [Setup]
 AppId=3395a99b-7299-496e-8697-0d11040556d8
 AppName={#MyAppName}
 AppVersion={#MyAppVersion}
-AppVerName={#MyAppName} 0.8.2
+AppVerName={#MyAppName} 0.8.3
 AppPublisher=猛贰录屏
 AppPublisherURL=https://mengpc.com/
 AppSupportURL=https://gitee.com/wuzhiguo/menger-screen-recording
 AppCopyright=© 2026 猛贰录屏
-VersionInfoVersion=0.8.2.0
+VersionInfoVersion=0.8.3.0
 VersionInfoDescription=猛贰录屏 Windows 安装程序
 VersionInfoProductName=猛贰录屏
 DefaultDirName={localappdata}\Programs\MengErRecorder
@@ -21,7 +21,7 @@ PrivilegesRequired=admin
 ArchitecturesAllowed=x64compatible
 ArchitecturesInstallIn64BitMode=x64compatible
 OutputDir=output
-OutputBaseFilename=MengErRecorder-Setup-0.8.2
+OutputBaseFilename=MengErRecorder-Setup-0.8.3
 SetupIconFile=..\public\brand\menger.ico
 UninstallDisplayIcon={app}\assets\brand\menger.ico
 UninstallDisplayName=猛贰录屏
@@ -31,7 +31,7 @@ WizardStyle=modern
 CloseApplications=yes
 RestartApplications=no
 AllowNoIcons=yes
-VersionInfoTextVersion=0.8.2
+VersionInfoTextVersion=0.8.3
 [Languages]
 Name: "chinesesimplified"; MessagesFile: "ChineseSimplified.isl"
 [Tasks]

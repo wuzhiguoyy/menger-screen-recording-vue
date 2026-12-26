@@ -17,7 +17,7 @@ usePageHead({
     {
       '@context': 'https://schema.org', '@type': 'SoftwareApplication',
       name: '猛贰录屏', alternateName: ['猛二录屏', '猛二录屏软件'], applicationCategory: 'MultimediaApplication', operatingSystem: 'Windows 10, Windows 11',
-      softwareVersion: '0.8.2', inLanguage: 'zh-CN', url: SITE_URL + '/', downloadUrl: DOWNLOAD_URL,
+      softwareVersion: '0.8.3', inLanguage: 'zh-CN', url: SITE_URL + '/', downloadUrl: DOWNLOAD_URL,
       screenshot: [absUrl('screenshots/hero-main.webp'), absUrl('screenshots/cloud-editor.webp')],
       description: 'Windows 高清录屏与云剪辑软件，支持系统声音、麦克风、圆形 Facecam 美颜、截图标注和 20GB 云盘。',
       featureList: ['全屏与指定区域录制', '麦克风 + 系统声音', '圆形 Facecam 美颜小窗', '截图与箭头/矩形/文字/马赛克标注', '20GB 云盘与断点续传', '在线云端剪辑'],
