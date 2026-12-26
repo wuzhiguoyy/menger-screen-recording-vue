@@ -1,2 +1,0 @@
-﻿# Force the www host to the canonical apex domain (only applies after both custom domains are bound)
-https://www.mengpc.com/* https://mengpc.com/:splat 301

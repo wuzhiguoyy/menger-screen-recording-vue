@@ -124,7 +124,7 @@ docs/                官网实机截图（桌面/移动）
 - Cloudflare Pages 设置：Framework preset = None（或 Vue），**Build command = `pnpm build`**，**Build output directory = `dist`**
 - 根目录无需设置；仓库自带 `.node-version`（22.16.0；Vite 8 需 Node ≥22.12）
 - 无需配置 build env（默认 SITE_URL=https://mengpc.com）；以后换域名才需要设 `VITE_SITE_URL`
-- Custom domains：添加 `mengpc.com`（主）与 `www.mengpc.com`（`public/_redirects` 会把 www 301 到 apex）。当前 mengpc.com 只有 SOA，尚未配置解析；Cloudflare 绑定 custom domain 后按其提示设置 CNAME/NS 即可。
-- `_headers` 已配置 HTML 不缓存、assets 长缓存、nosniff、Referrer-Policy、Permissions-Policy。
+- Custom domains：添加 `mengpc.com`（主）与 `www.mengpc.com`。Cloudflare Pages 的 `_redirects` 不支持域名级重定向，请在 Cloudflare Redirect Rules 里给 www 配置 301 到 apex，并只把 apex 设为主 canonical。当前 mengpc.com 只有 SOA，尚未配置解析；Cloudflare 绑定 custom domain 后按其提示设置 CNAME/NS 即可。
+- `_headers` 已配置 HTML 不缓存、assets 长缓存、nosniff、Referrer-Policy、Permissions-Policy。\n- 注意：Cloudflare Pages `_redirects` 只支持路径级重定向，域名级 301 必须在 Cloudflare Redirect Rules 设置。
 - 安装包 159MB 不进 GitHub，所以下载按钮指向已上线验证的持久 URL：`https://nebu.nat100.top/menger-site/downloads/MengErRecorder-Setup-0.8.0.exe`（一键下载，SHA 不变）。
 - Bing 验证码暂时没有：拿到后在 Cloudflare Pages 环境变量设 `BING_SITE_VERIFICATION`，重新部署即可注入 meta；或在 Cloudflare DNS 加 TXT 验证。
