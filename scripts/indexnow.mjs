@@ -5,13 +5,21 @@ import path from 'node:path'
 // The key file is in public/, so Vite copies it to dist/ and the live site root.
 const root = process.cwd()
 const publicDir = path.join(root, 'public')
-const keyFiles = fs.readdirSync(publicDir).filter((name) => /^[a-f0-9]{32}\.txt$/i.test(name))
-if (keyFiles.length !== 1) {
-  console.error('Expected exactly one 32-hex IndexNow key file in public/, found:', keyFiles)
+const keyFiles = fs.readdirSync(publicDir).filter((name) => /^[a-f0-9]{8,128}\.txt$/i.test(name))
+const validKeyFiles = keyFiles.filter((name) => {
+  const body = fs.readFileSync(path.join(publicDir, name), 'utf8').trim()
+  return body === name.replace(/\.txt$/i, '')
+})
+for (const name of keyFiles.filter((name) => !validKeyFiles.includes(name))) {
+  console.warn(`Ignoring ${name}: its content does not match the filename (not a valid IndexNow key file).`)
+}
+if (validKeyFiles.length !== 1) {
+  console.error('Expected exactly one valid IndexNow key file (filename == content) in public/, found:', validKeyFiles)
   process.exit(1)
 }
-const key = keyFiles[0].replace(/\.txt$/i, '')
-const keyLocation = `https://mengpc.com/${keyFiles[0]}`
+const keyFile = validKeyFiles[0]
+const key = keyFile.replace(/\.txt$/i, '')
+const keyLocation = `https://mengpc.com/${keyFile}`
 const sitemapFile = path.join(root, 'dist', 'sitemap.xml')
 if (!fs.existsSync(sitemapFile)) {
   console.error('dist/sitemap.xml not found. Run the build first.')
