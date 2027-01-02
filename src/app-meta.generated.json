@@ -1,0 +1,9 @@
+{
+  "version": "0.8.19",
+  "sha256": "5fbae43444519ba01d0412e8ab685a7fe21ccea71814227f5a4da70aeb9e9cbc",
+  "downloadName": "MengErRecorder-Setup.exe",
+  "downloadUrl": "https://nebu.nat100.top/menger-site/downloads/MengErRecorder-Setup.exe",
+  "sizeBytes": 167774720,
+  "fetchedAt": "2027-01-02T10:54:46.278Z",
+  "source": "https://nebu.nat100.top/menger/api/app/version?platform=windows-x64"
+}

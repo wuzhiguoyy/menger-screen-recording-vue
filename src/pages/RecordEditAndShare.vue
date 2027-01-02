@@ -1,7 +1,7 @@
 <script setup>
 import { RouterLink } from 'vue-router'
 import { usePageHead } from '../usePageHead'
-import { SITE_URL, asset } from '../site'
+import { SITE_URL, DOWNLOAD_VERSION, asset } from '../site'
 import CtaBand from '../components/CtaBand.vue'
 
 usePageHead({
@@ -63,7 +63,7 @@ usePageHead({
       <h3>免费吗？</h3>
       <p>每个账号自动分配 20GB 云盘；下载客户端后即可注册使用。后续付费/容量政策以官网和产品页公告为准。</p>
 
-      <div class="note"><strong>v0.8.4 preview 说明：</strong>以上基础云剪辑链路已上线；媒体上传/云盘素材、贴纸、转场、画中画、背景模糊等 v0.8 面板仍在补齐，不会把未完成的功能写成已发布。</div>
+      <div class="note"><strong>当前 v{{ DOWNLOAD_VERSION }} 说明：</strong>以上基础云剪辑链路已上线；媒体上传/云盘素材、贴纸、转场、画中画、背景模糊等 v0.8 面板仍在补齐，不会把未完成的功能写成已发布。</div>
 
       <p style="margin-top:26px">接着看：<RouterLink to="/cloud-editing">云端剪辑详细介绍</RouterLink> · <RouterLink to="/guides/how-to-screen-record-windows">Windows 怎么录屏</RouterLink> · <RouterLink to="/download">下载 Windows 安装包</RouterLink></p>
     </div>

@@ -2,7 +2,7 @@
 import { RouterLink } from 'vue-router'
 import { usePageHead } from '../usePageHead'
 import { featureCards, faqs, steps, guides } from '../content'
-import { SITE_URL, DOWNLOAD_URL, DOWNLOAD_SIZE, asset, absUrl } from '../site'
+import { SITE_URL, DOWNLOAD_URL, DOWNLOAD_SIZE, DOWNLOAD_VERSION, asset, absUrl } from '../site'
 import CtaBand from '../components/CtaBand.vue'
 
 const featureIcons = { screen: 'feature-icons/screen.webp', mic: 'feature-icons/mic.webp', face: 'feature-icons/face.webp', scissors: 'feature-icons/scissors.webp', cloud: 'feature-icons/cloud.webp', edit: 'feature-icons/edit.webp' }
@@ -17,7 +17,7 @@ usePageHead({
     {
       '@context': 'https://schema.org', '@type': 'SoftwareApplication',
       name: '猛贰录屏', alternateName: ['猛二录屏', '猛二录屏软件'], applicationCategory: 'MultimediaApplication', operatingSystem: 'Windows 10, Windows 11',
-      softwareVersion: '0.8.4', inLanguage: 'zh-CN', url: SITE_URL + '/', downloadUrl: DOWNLOAD_URL,
+      softwareVersion: DOWNLOAD_VERSION, inLanguage: 'zh-CN', url: SITE_URL + '/', downloadUrl: DOWNLOAD_URL,
       screenshot: [absUrl('screenshots/hero-main.webp'), absUrl('screenshots/cloud-editor.webp')],
       description: 'Windows 高清录屏与云剪辑软件，支持系统声音、麦克风、圆形 Facecam 美颜、截图标注和 20GB 云盘。',
       featureList: ['全屏与指定区域录制', '麦克风 + 系统声音', '圆形 Facecam 美颜小窗', '截图与箭头/矩形/文字/马赛克标注', '20GB 云盘与断点续传', '在线云端剪辑'],

@@ -2,7 +2,7 @@
 import { RouterLink } from 'vue-router'
 import { usePageHead } from '../usePageHead'
 import { featureCards } from '../content'
-import { SITE_URL, asset, absUrl } from '../site'
+import { SITE_URL, DOWNLOAD_VERSION, asset, absUrl } from '../site'
 import CtaBand from '../components/CtaBand.vue'
 
 const featureIcons = { screen: 'feature-icons/screen.webp', mic: 'feature-icons/mic.webp', face: 'feature-icons/face.webp', scissors: 'feature-icons/scissors.webp', cloud: 'feature-icons/cloud.webp', edit: 'feature-icons/edit.webp' }
@@ -99,7 +99,7 @@ usePageHead({
         <li><strong>本地文件：</strong>客户端不建立本地长期素材库；上传校验成功后清理本地临时文件。下载 MP4 是用户主动导出。</li>
       </ul>
 
-      <div class="note"><strong>当前版本说明：</strong>当前公开下载为 v0.8.4 preview。云端剪辑完整 v0.8 的媒体上传/云盘素材、贴纸、转场、画中画、背景渐变/模糊/图片、音频上传录音混音等面板仍在补齐；基础录屏、上传、播放和分享已可使用。</div>
+      <div class="note"><strong>当前版本说明：</strong>当前公开下载为 v{{ DOWNLOAD_VERSION }}。云端剪辑完整 v0.8 的媒体上传/云盘素材、贴纸、转场、画中画、背景渐变/模糊/图片、音频上传录音混音等面板仍在补齐；基础录屏、上传、播放和分享已可使用。</div>
 
       <h2>没有 AI，专注基础录屏</h2>
       <p>猛贰录屏不包含 AI 自动字幕、AI 配音、AI 抠像、AI 成片，也不内置第三方版权素材库。它只把基础录制、云端保存和手动剪辑做扎实，让你把注意力留给内容本身。</p>

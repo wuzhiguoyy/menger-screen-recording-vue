@@ -5,8 +5,8 @@ import { SITE_URL, asset } from '../site'
 import CtaBand from '../components/CtaBand.vue'
 
 usePageHead({
-  title: 'Windows 电脑怎么录屏？Windows 11/10 录屏方法教程（2026）',
-  description: 'Windows 电脑怎么录屏？介绍 Windows 自带 Game Bar 录屏怎么用、适合哪些场景，再手把手说明用猛贰录屏录制全屏/指定区域、系统声音与麦克风、带摄像头、停止保存与上传的完整步骤。',
+  title: 'Windows 电脑怎么录屏？Windows 11/10 录屏方法教程（2026，含声音与摄像头）',
+  description: 'Windows 11/10 电脑怎么录屏？先给一分钟答案，再对比自带 Xbox Game Bar、PowerPoint 和猛贰录屏：手把手讲全屏或区域录制、系统声音与麦克风、摄像头 Facecam、帧率、停止保存、上传分享与云剪辑的完整步骤。',
   path: '/guides/how-to-screen-record-windows',
   keywords: 'Windows怎么录屏,电脑怎么录屏,Windows11怎么录屏,Windows10录屏,Win+G录屏,电脑录屏教程,Windows录屏软件,屏幕录制教程',
   schema: [
@@ -17,7 +17,7 @@ usePageHead({
         { '@type': 'HowToStep', name: '开始录制', text: '选择帧率后点开始录制，3 秒倒计时后开始；F10 暂停/继续，F9 停止。' },
         { '@type': 'HowToStep', name: '上传与分享', text: '停止后填写标题上传，完成后到我的录制回放、复制分享链接或进入云端剪辑。' },
       ] },
-    { '@context': 'https://schema.org', '@type': 'Article', headline: 'Windows 电脑怎么录屏？', url: SITE_URL + '/guides/how-to-screen-record-windows', inLanguage: 'zh-CN', datePublished: '2026-12-26', dateModified: '2026-12-26', author: { '@type': 'Organization', name: '猛贰录屏' } },
+    { '@context': 'https://schema.org', '@type': 'Article', headline: 'Windows 电脑怎么录屏？', url: SITE_URL + '/guides/how-to-screen-record-windows', inLanguage: 'zh-CN', datePublished: '2026-12-26', dateModified: '2027-01-02', author: { '@type': 'Organization', name: '猛贰录屏' } },
     { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [{ '@type': 'ListItem', position: 1, name: '首页', item: SITE_URL + '/' }, { '@type': 'ListItem', position: 2, name: '录屏教程', item: SITE_URL + '/guides' }, { '@type': 'ListItem', position: 3, name: 'Windows 电脑怎么录屏', item: SITE_URL + '/guides/how-to-screen-record-windows' }] },
   ],
 })
@@ -30,10 +30,12 @@ usePageHead({
       <span class="eyebrow">HOW TO RECORD</span>
       <h1>Windows 电脑怎么录屏？Windows 11 / 10 录屏方法教程</h1>
       <p>想在 Windows 上录屏，先看你要录什么：只录一个游戏窗口、录整个桌面，还是带麦克风、摄像头讲解的完整视频？下面从 Windows 自带录屏讲起，再给出一套适合教程、会议、演示和分享的完整方案。</p>
+      <p class="hero-note">更新于 2027-01-02 · 适用 Windows 10 / 11 · 实测步骤以猛贰录屏当前版本为准</p>
     </div>
   </section>
   <article class="section">
     <div class="container prose" style="max-width:900px">
+      <div class="panel" style="padding:24px;margin-bottom:24px"><strong>一分钟答案：</strong>快速录游戏或单个窗口，按 <strong>Win+G</strong> 用系统自带 Game Bar；需要录整个桌面、指定区域，并同时带系统声音、麦克风讲解和 Facecam 人像，就打开猛贰录屏，选「全屏」或「区域」→ 打开声音 → 开始录制，最后停止、上传和剪辑。</div>
       <h2>方法一：Windows 自带 Xbox Game Bar（Win+G）</h2>
       <p>Windows 10 / 11 自带 Xbox Game Bar。按键盘上的 <strong>Win+G</strong> 可以打开录制面板，也可以直接按 <strong>Win+Alt+R</strong> 开始或停止录制。它是系统自带、无需安装的最快方式，适合快速录一个游戏或应用窗口。</p>
       <p>但要注意它的限制：Game Bar 主要针对活动窗口，录“桌面”“文件资源管理器”或整个屏幕时可能不方便，也不适合切换多个窗口的完整讲解；想选录制区域、添加圆形摄像头画面或录制系统声音与麦克风分别调整，系统自带工具往往不够用。</p>
@@ -59,6 +61,24 @@ usePageHead({
         <div class="panel"><h3>录教程、演示、带旁白</h3><p>用猛贰录屏：全屏/区域、系统声音+麦克风、圆形 Facecam、截图标注、云盘分享和云剪辑都在一个流程里。</p></div>
       </div>
 
+      <h2>录前 60 秒检查清单</h2>
+      <ol>
+        <li>先把要录的课件、软件或网页打开，并确认它没有被别的窗口遮挡；准备好要演示的步骤。</li>
+        <li>选全屏或区域。只录一块 PPT/软件窗口时用「区域」，可减少无关画面。</li>
+        <li>打开要录的声音：电脑内声音用「系统声音」，自己讲解用「麦克风旁白」。两路都能试录 3 秒再回放。</li>
+        <li>需要人像时打开「Facecam 小窗」，把人像拖到不挡内容的位置；录前检查摄像头画面。</li>
+        <li>选择帧率。演示类通常 30 FPS 足够，游戏或快速操作可试 60 FPS；确认磁盘有足够空间。</li>
+        <li>录制后先停止并等待保存完成，再上传、回放或进入云剪辑。</li>
+      </ol>
+
+      <h2>常见误区：为什么“录了但不好用”？</h2>
+      <ul>
+        <li><strong>用 Game Bar 录桌面却发现录不到：</strong>Game Bar 偏向当前游戏/活动窗口，要录完整桌面或跨窗口演示，选用专门的 Windows 录屏软件。</li>
+        <li><strong>画面有但没有讲解声：</strong>只开了系统声音。需要自己讲解时还要打开「麦克风旁白」。</li>
+        <li><strong>文件太大/动作模糊：</strong>降低不必要的帧率、缩小录制区域，并在网速一般时考虑先降低画质。分辨率、帧率与文件大小的关系见<RouterLink to="/guides/screen-recording-quality-fps">录屏帧率与画质设置</RouterLink>。</li>
+        <li><strong>录完卡顿、掉帧：</strong>关闭高占用应用，先降帧率/分辨率排查，详见<RouterLink to="/guides/screen-recording-lag-fix">录屏卡顿与音画不同步排查</RouterLink>。</li>
+      </ul>
+
       <h2>Windows 怎么录屏常见问题</h2>
       <h3>Windows 自带录屏能录全屏吗？</h3>
       <p>Game Bar 主要录制当前游戏/活动窗口，并非所有桌面应用与文件资源管理器都能顺利录。如果要录完整桌面、切换窗口或选指定范围，建议用猛贰录屏。</p>
@@ -67,7 +87,7 @@ usePageHead({
       <h3>录制中人像会挡画面吗？</h3>
       <p>Facecam 圆形小窗可拖动位置、20/30/40% 缩放和镜像，录屏前先摆好；录制中也能开关。</p>
 
-      <p style="margin-top:26px">接着读：<RouterLink to="/guides/screen-record-with-sound">电脑录屏怎么录声音</RouterLink> · <RouterLink to="/guides/screen-record-with-camera-facecam">录屏怎么带摄像头</RouterLink> · <RouterLink to="/guides/record-edit-and-share">录完怎么剪</RouterLink></p>
+      <p style="margin-top:26px">接着读：<RouterLink to="/guides/screen-record-with-sound">电脑录屏怎么录声音</RouterLink> · <RouterLink to="/guides/screen-record-with-camera-facecam">录屏怎么带摄像头</RouterLink> · <RouterLink to="/guides/screen-recording-quality-fps">录屏帧率与画质</RouterLink> · <RouterLink to="/guides/screen-recording-lag-fix">录屏卡顿排查</RouterLink> · <RouterLink to="/guides/record-edit-and-share">录完怎么剪</RouterLink></p>
       <p><RouterLink class="btn btn-primary btn-lg" to="/download">下载猛贰录屏 Windows 安装包 →</RouterLink></p>
     </div>
   </article>

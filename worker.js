@@ -19,6 +19,21 @@ const DOWNLOAD_FILES = new Set([
 export default {
   async fetch(request, env) {
     const url = new URL(request.url);
+    // Same-origin JSON proxy for the public app version policy. The website reads this
+    // dynamically, so a release policy change does not require editing a version number.
+    if (url.pathname === '/api/app-version') {
+      try {
+        const upstream = await fetch('https://nebu.nat100.top/menger/api/app/version?platform=windows-x64', {
+          headers: { accept: 'application/json' },
+          cf: { cacheTtl: 60, cacheEverything: true },
+        });
+        if (!upstream.ok) return new Response(JSON.stringify({ error: 'version_unavailable' }), { status: 502, headers: { 'content-type': 'application/json; charset=utf-8' } });
+        const body = await upstream.text();
+        return new Response(body, { status: 200, headers: { 'content-type': 'application/json; charset=utf-8', 'cache-control': 'public, max-age=60, stale-while-revalidate=300' } });
+      } catch (e) {
+        return new Response(JSON.stringify({ error: 'version_unavailable' }), { status: 502, headers: { 'content-type': 'application/json; charset=utf-8' } });
+      }
+    }
     if (REMOVED_PRIVATE_SCREENSHOTS.has(url.pathname)) return new Response('Not Found', { status: 404, headers: { 'cache-control': 'no-store' } });
     if (Object.prototype.hasOwnProperty.call(verificationFiles, url.pathname)) {
       return new Response(verificationFiles[url.pathname], { status: 200, headers: { 'content-type': 'text/html; charset=utf-8', 'cache-control': 'no-store' } });

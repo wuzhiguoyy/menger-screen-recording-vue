@@ -1,7 +1,7 @@
 <script setup>
 import { RouterLink } from 'vue-router'
 import { usePageHead } from '../usePageHead'
-import { SITE_URL, DOWNLOAD_URL, DOWNLOAD_NAME, DOWNLOAD_SIZE, DOWNLOAD_SHA256, absUrl } from '../site'
+import { SITE_URL, DOWNLOAD_URL, DOWNLOAD_NAME, DOWNLOAD_SIZE, DOWNLOAD_SHA256, DOWNLOAD_VERSION, absUrl } from '../site'
 import CtaBand from '../components/CtaBand.vue'
 
 const shaUrl = DOWNLOAD_URL + '.sha256'
@@ -16,7 +16,7 @@ const requirements = [
 
 usePageHead({
   title: '下载猛贰录屏 Windows 版 - EXE 安装包｜Windows 10/11 高清录屏',
-  description: '下载猛贰录屏 Windows EXE 安装包。约 152 MB，包含 OBS Studio 33 运行时。双击后在用户账户控制点“是”，按向导即可完成安装，自动创建桌面与开始菜单快捷方式。支持 Windows 10/11 64 位。',
+  description: `下载猛贰录屏 Windows EXE 安装包 v${DOWNLOAD_VERSION}（${DOWNLOAD_SIZE}），包含 OBS Studio 33 运行时。双击后在用户账户控制点“是”，按向导即可完成安装，自动创建桌面与开始菜单快捷方式。支持 Windows 10/11 64 位。`,
   path: '/download',
   keywords: '猛贰录屏下载,录屏软件下载,Windows录屏软件,录屏软件安装包,EXE安装包,电脑录屏下载,高清录屏软件,Windows10录屏,Windows11录屏',
   schema: [
@@ -37,12 +37,12 @@ usePageHead({
         <h1>下载猛贰录屏<br />Windows 安装包</h1>
         <p class="lead">一个 EXE，双击后 Windows 会请求管理员权限，点“是”再按向导点“下一步”就能装好。安装完成后自动创建桌面和开始菜单快捷方式。</p>
         <div class="hero-meta" style="margin-top:24px"><span>Windows 10 / 11 64 位</span><span>双击后 UAC 点“是”</span><span>包含 OBS Studio 33 运行时</span></div>
-        <p class="hero-note" style="color:#9cbac6">版本 v0.8.4 preview · {{ DOWNLOAD_SIZE }} · 下载文件：{{ DOWNLOAD_NAME }}</p>
+        <p class="hero-note" style="color:#9cbac6">版本 v{{ DOWNLOAD_VERSION }} · {{ DOWNLOAD_SIZE }} · 下载文件：{{ DOWNLOAD_NAME }}</p>
       </div>
       <aside class="download-card">
         <p class="file">官方 Windows 安装包 · EXE</p>
         <h2>{{ DOWNLOAD_NAME }}</h2>
-        <div class="download-meta"><span>版本 v0.8.4</span><span>{{ DOWNLOAD_SIZE }}</span><span>Windows x64</span></div>
+        <div class="download-meta"><span>版本 v{{ DOWNLOAD_VERSION }}</span><span>{{ DOWNLOAD_SIZE }}</span><span>Windows x64</span></div>
         <a class="btn btn-primary btn-xl" :href="DOWNLOAD_URL" download>↓ 点击下载 Windows 安装包</a>
         <ol class="download-steps">
           <li>下载完成后，在浏览器的“下载”中找到这个 EXE</li>
@@ -87,7 +87,7 @@ usePageHead({
       <h3>视频教程在哪里？</h3>
       <p>页面还在持续补充中。当前可先查看 <RouterLink to="/features">功能详解</RouterLink> 和 <RouterLink to="/faq">常见问题</RouterLink>；如果安装或使用中遇到问题，可以查看常见问题或重新下载最新安装包。</p>
       <h3>为什么安装包这么大？</h3>
-      <p>安装包内置了完整的 OBS Studio 33 运行时与画面/音视频组件（约 540 MB 安装体积），所以不需要客户另外下载安装 OBS。压缩后的 EXE 安装包约 152 MB。</p>
+        <p>安装包内置了完整的 OBS Studio 33 运行时与画面/音视频组件（约 540 MB 安装体积），所以不需要客户另外下载安装 OBS。压缩后的 EXE 安装包{{ DOWNLOAD_SIZE }}。</p>
       <h3>后续版本如何更新？</h3>
       <p>请回到本站下载页下载最新安装包，双击覆盖安装即可；请先退出正在运行的猛贰录屏。云端草稿保存在账号中，不会因为客户端升级而丢失。</p>
     </div>

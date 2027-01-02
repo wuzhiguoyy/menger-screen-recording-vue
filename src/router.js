@@ -14,6 +14,9 @@ import GameScreenRecording from './pages/GameScreenRecording.vue'
 import CourseRecording from './pages/CourseRecording.vue'
 import MeetingRecording from './pages/MeetingRecording.vue'
 import WatermarkFreeRecording from './pages/WatermarkFreeRecording.vue'
+import FreeScreenRecorder from './pages/FreeScreenRecorder.vue'
+import RecordingQualityFps from './pages/RecordingQualityFps.vue'
+import RecordingLagFix from './pages/RecordingLagFix.vue'
 import FaqView from './pages/FaqView.vue'
 import PrivacyView from './pages/PrivacyView.vue'
 import TermsView from './pages/TermsView.vue'
@@ -35,6 +38,9 @@ export const routes = [
   { path: '/guides/course-recording', name: 'guide-course', component: CourseRecording },
   { path: '/guides/meeting-recording', name: 'guide-meeting', component: MeetingRecording },
   { path: '/guides/watermark-free-screen-recording', name: 'guide-watermark-free', component: WatermarkFreeRecording },
+  { path: '/guides/free-screen-recorder-windows', name: 'guide-free-recorder', component: FreeScreenRecorder },
+  { path: '/guides/screen-recording-quality-fps', name: 'guide-quality-fps', component: RecordingQualityFps },
+  { path: '/guides/screen-recording-lag-fix', name: 'guide-lag-fix', component: RecordingLagFix },
   { path: '/faq', name: 'faq', component: FaqView },
   { path: '/privacy', name: 'privacy', component: PrivacyView },
   { path: '/terms', name: 'terms', component: TermsView },

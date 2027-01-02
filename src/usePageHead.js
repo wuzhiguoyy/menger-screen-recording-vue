@@ -5,6 +5,18 @@ import { SITE_URL, canonical } from './site'
 export function usePageHead({ title, description, path = '/', keywords = '', schema = [] }) {
   const url = canonical(path)
   const image = SITE_URL + '/og-cover.png'
+  const organization = { '@type': 'Organization', '@id': SITE_URL + '/#organization', name: '猛贰录屏', url: SITE_URL + '/' }
+  const normalizedSchema = schema.map((item) => {
+    if (!item || item['@type'] !== 'Article') return item
+    return {
+      ...item,
+      description: item.description || description,
+      mainEntityOfPage: item.mainEntityOfPage || url,
+      publisher: item.publisher || organization,
+      author: item.author || { '@type': 'Organization', name: '猛贰录屏' },
+      inLanguage: item.inLanguage || 'zh-CN',
+    }
+  })
   useHead({
     title,
     meta: [
@@ -29,6 +41,6 @@ export function usePageHead({ title, description, path = '/', keywords = '', sch
       { rel: 'canonical', href: url },
       { rel: 'alternate', hreflang: 'zh-CN', href: url },
     ],
-    script: schema.map((obj) => ({ type: 'application/ld+json', innerHTML: JSON.stringify(obj) })),
+    script: normalizedSchema.map((obj) => ({ type: 'application/ld+json', innerHTML: JSON.stringify(obj) })),
   })
 }

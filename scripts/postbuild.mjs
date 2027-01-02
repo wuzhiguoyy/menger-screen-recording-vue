@@ -22,6 +22,9 @@ const pageList = [
   ['guides/course-recording', '0.8', 'monthly'],
   ['guides/meeting-recording', '0.8', 'monthly'],
   ['guides/watermark-free-screen-recording', '0.8', 'monthly'],
+  ['guides/free-screen-recorder-windows', '0.9', 'monthly'],
+  ['guides/screen-recording-quality-fps', '0.8', 'monthly'],
+  ['guides/screen-recording-lag-fix', '0.8', 'monthly'],
   ['download', '0.9', 'weekly'], ['faq', '0.8', 'monthly'], ['privacy', '0.3', 'yearly'], ['terms', '0.3', 'yearly'],
 ]
 const lastmod = new Date().toISOString().slice(0, 10)

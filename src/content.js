@@ -9,7 +9,7 @@ export const featureCards = [
 
 export const faqs = [
   { q: '猛贰录屏支持哪些系统？', a: '支持 Windows 10 / Windows 11 的 64 位系统。当前版本是 Windows 桌面客户端，需要安装包自带的 OBS Studio 33 录屏内核；上传、分享、云端剪辑需要联网登录。' },
-  { q: '下载安装包后怎么安装？', a: '在本站下载页点击“下载 Windows 安装包”，得到一个 EXE 安装程序。双击后按向导点击下一步即可完成安装；安装器会创建开始菜单快捷方式，并可创建桌面快捷方式。0.8.4 起使用自提权启动器：双击后请在 Windows 用户账户控制（UAC）中点“是”，启动器会自动继续安装向导。' },
+  { q: '下载安装包后怎么安装？', a: '在本站下载页点击“下载 Windows 安装包”，得到一个 EXE 安装程序。双击后按向导点击下一步即可完成安装；安装器会创建开始菜单快捷方式，并可创建桌面快捷方式。安装包使用自提权启动器：双击后请在 Windows 用户账户控制（UAC）中点“是”，启动器会自动继续安装向导。' },
   { q: '录制的视频有水印吗？', a: '注册并登录后录制的视频无水印，录制不限时长。未登录游客可以试录，单次最长 2 分钟，且只保留在本次会话的临时缓存；游客不能云盘上传、分享或查看云端历史。' },
   { q: '云盘容量是多少？', a: '每个账户自动分配 20GB 云盘。上传前会校验已用空间 + 新文件大小不超过 20GB；满额会提示 QUOTA_EXCEEDED，你可以删除云端文件释放空间。云端剪辑导出的新成片也会计入配额，原片不会被修改。' },
   { q: '录屏能同时录系统声音和麦克风吗？', a: '可以。猛贰录屏把系统声音和麦克风旁白分别开关、独立调节音量并显示实时电平；还支持 3 秒倒计时、暂停/继续/停止，以及 F9 开始/停止、F10 暂停、F8 截图等全局快捷键。' },
@@ -42,4 +42,7 @@ export const guides = [
   { to: '/guides/course-recording', tag: 'COURSE', title: '课程录制软件怎么选？', desc: '网课、知识付费课程录屏教程：老师录课、麦克风口播、Facecam、课程剪辑与分享。' },
   { to: '/guides/meeting-recording', tag: 'MEETING', title: '会议录屏怎么录？', desc: 'Windows 会议录屏教程：录腾讯会议、钉钉、飞书等会议画面与系统声音、麦克风，注意录前授权。' },
   { to: '/guides/watermark-free-screen-recording', tag: 'NO WATERMARK', title: '电脑无水印录屏工具怎么选？', desc: '免费无水印录屏怎么选：Windows 自带 Game Bar、免费限制、登录后无水印政策与导出检查。' },
+  { to: '/guides/free-screen-recorder-windows', tag: 'FREE', title: '免费电脑录屏软件怎么选？', desc: '对比 Windows 自带 Game Bar、OBS 与猛贰录屏：免费路线、时长/水印/功能限制和 30 秒决策。' },
+  { to: '/guides/screen-recording-quality-fps', tag: 'QUALITY', title: '录屏帧率与画质怎么选？', desc: '30/60/120 FPS、1080p、录制区域与文件大小怎么取舍；卡顿时按顺序降参数。' },
+  { to: '/guides/screen-recording-lag-fix', tag: 'TROUBLESHOOT', title: '录屏卡顿、掉帧怎么排查？', desc: '区分预览卡、录制掉帧与在线缓冲卡；10 步排查、音画不同步和最小测试方法。' },
 ]

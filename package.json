@@ -5,9 +5,11 @@
   "type": "module",
   "scripts": {
     "dev": "vite --host 0.0.0.0",
-    "build": "vite-ssg build && node scripts/postbuild.mjs",
+    "build": "node scripts/sync-app-meta.mjs && vite-ssg build && node scripts/postbuild.mjs",
     "preview": "vite preview --host 0.0.0.0",
-    "seo": "node scripts/postbuild.mjs"
+    "seo": "node scripts/postbuild.mjs",
+    "sync:app-meta": "node scripts/sync-app-meta.mjs",
+    "indexnow": "node scripts/indexnow.mjs"
   },
   "dependencies": {
     "@unhead/vue": "^3.5.5",
